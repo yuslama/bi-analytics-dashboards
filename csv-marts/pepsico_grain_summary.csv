@@ -1,0 +1,4 @@
+grain_definition,total_count,active_count,discontinued_count,active_share_pct
+1. Canonical Distinct SKUs (187),187,151,36,80.75
+2. Regional Variants (190),190,154,36,81.05
+3. Raw Tableau Rows (223),223,179,44,80.27

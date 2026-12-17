@@ -1,0 +1,18 @@
+# Python / Environments
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Local Metabase runtime & generated warehouse
+*.sqlite
+*.db
+metabase.jar
+metabase-app-db*
+metabase_dashboards.json
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/

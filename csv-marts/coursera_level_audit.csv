@@ -1,0 +1,5 @@
+difficulty_level,pooled_rows,unique_courses,zero_review_courses,pooled_mean_reviews,unique_mean_reviews,unique_median_reviews
+Beginner level,4871,3507,631,2539.6,1569.1,127.0
+Intermediate level,2131,1543,336,1374.0,895.3,78.0
+Not specified,1106,856,64,1519.6,1274.6,357.5
+Advanced level,262,187,37,500.5,426.9,112.0

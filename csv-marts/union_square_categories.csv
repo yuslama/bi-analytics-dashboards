@@ -1,0 +1,6 @@
+category,total_listings,listing_share_pct,mapped_listings,unlocated_listings,raw_distinct_types,trimmed_distinct_types,canonical_distinct_types
+Food and Drink,357,40.57,355,2,4,4,4
+Retail,277,31.48,276,1,12,11,10
+Services,186,21.14,185,1,6,6,6
+Points of Interest,46,5.23,45,1,5,5,4
+Parking,14,1.59,14,0,1,1,1

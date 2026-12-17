@@ -1,0 +1,6734 @@
+{
+  "metadata": {
+    "protocol": "grouped_locked_test_nested_fold_local_tuning_1se_selection",
+    "source_revision": "6557039164af7147b293259b818b3d95019654ed",
+    "random_state": 42,
+    "intended_use": "Educational ML benchmark only (non-clinical)"
+  },
+  "provenance_summary": {
+    "competition_s4e2_rows": 20758,
+    "original_uci_rows": 2111,
+    "combined_labeled_rows_before_exclusions": 22869,
+    "missing_values_competition": 0,
+    "missing_values_original": 0,
+    "unique_exact_feature_groups_before_exclusions": 22843,
+    "quarantined_conflicting_label_groups": 2,
+    "quarantined_conflicting_label_rows": 4,
+    "modeling_rows_after_conflict_exclusion": 22865,
+    "modeling_unique_feature_groups": 22841
+  },
+  "historical_reference": {
+    "source": "obesity_risk.ipynb @ 65570391 (PyCaret un-grouped 10-fold CV on 70% split)",
+    "dummy_accuracy": 0.1911,
+    "logistic_accuracy": 0.8689,
+    "tuned_xgboost_accuracy": 0.9136,
+    "tuned_xgboost_std": 0.0094,
+    "tuned_xgboost_weighted_f1": 0.9134
+  },
+  "dev_cv_majority": {
+    "model_name": "majority_most_frequent",
+    "feature_set": "full_raw",
+    "feature_description": "All 16 raw features (8 numeric + 8 categorical, no derived BMI).",
+    "includes_weight_height": true,
+    "includes_derived_bmi": false,
+    "evaluation_scope": "dev_grouped_cv_only_locked_test_sealed",
+    "n_folds": 10,
+    "cv_fold_summary": {
+      "accuracy": {
+        "mean": 0.191132,
+        "std": 0.000275,
+        "se": 8.7e-05,
+        "min": 0.190815,
+        "max": 0.191361
+      },
+      "macro_f1": {
+        "mean": 0.045847,
+        "std": 5.5e-05,
+        "se": 1.8e-05,
+        "min": 0.045783,
+        "max": 0.045893
+      },
+      "weighted_f1": {
+        "mean": 0.06134,
+        "std": 0.000163,
+        "se": 5.1e-05,
+        "min": 0.061152,
+        "max": 0.061475
+      },
+      "balanced_accuracy": {
+        "mean": 0.142857,
+        "std": 0.0,
+        "se": 0.0,
+        "min": 0.142857,
+        "max": 0.142857
+      }
+    },
+    "fold_results": [
+      {
+        "fold": 0,
+        "train_rows": 16462,
+        "val_rows": 1829,
+        "unseen_val_categories": {},
+        "accuracy": 0.191361,
+        "macro_f1": 0.045893,
+        "weighted_f1": 0.061475,
+        "balanced_accuracy": 0.142857,
+        "missing_support_labels": []
+      },
+      {
+        "fold": 1,
+        "train_rows": 16462,
+        "val_rows": 1829,
+        "unseen_val_categories": {},
+        "accuracy": 0.191361,
+        "macro_f1": 0.045893,
+        "weighted_f1": 0.061475,
+        "balanced_accuracy": 0.142857,
+        "missing_support_labels": []
+      },
+      {
+        "fold": 2,
+        "train_rows": 16461,
+        "val_rows": 1830,
+        "unseen_val_categories": {},
+        "accuracy": 0.191257,
+        "macro_f1": 0.045872,
+        "weighted_f1": 0.061413,
+        "balanced_accuracy": 0.142857,
+        "missing_support_labels": []
+      },
+      {
+        "fold": 3,
+        "train_rows": 16462,
+        "val_rows": 1829,
+        "unseen_val_categories": {},
+        "accuracy": 0.191361,
+        "macro_f1": 0.045893,
+        "weighted_f1": 0.061475,
+        "balanced_accuracy": 0.142857,
+        "missing_support_labels": []
+      },
+      {
+        "fold": 4,
+        "train_rows": 16462,
+        "val_rows": 1829,
+        "unseen_val_categories": {},
+        "accuracy": 0.190815,
+        "macro_f1": 0.045783,
+        "weighted_f1": 0.061152,
+        "balanced_accuracy": 0.142857,
+        "missing_support_labels": []
+      },
+      {
+        "fold": 5,
+        "train_rows": 16462,
+        "val_rows": 1829,
+        "unseen_val_categories": {},
+        "accuracy": 0.190815,
+        "macro_f1": 0.045783,
+        "weighted_f1": 0.061152,
+        "balanced_accuracy": 0.142857,
+        "missing_support_labels": []
+      },
+      {
+        "fold": 6,
+        "train_rows": 16462,
+        "val_rows": 1829,
+        "unseen_val_categories": {},
+        "accuracy": 0.191361,
+        "macro_f1": 0.045893,
+        "weighted_f1": 0.061475,
+        "balanced_accuracy": 0.142857,
+        "missing_support_labels": []
+      },
+      {
+        "fold": 7,
+        "train_rows": 16462,
+        "val_rows": 1829,
+        "unseen_val_categories": {},
+        "accuracy": 0.190815,
+        "macro_f1": 0.045783,
+        "weighted_f1": 0.061152,
+        "balanced_accuracy": 0.142857,
+        "missing_support_labels": []
+      },
+      {
+        "fold": 8,
+        "train_rows": 16462,
+        "val_rows": 1829,
+        "unseen_val_categories": {},
+        "accuracy": 0.191361,
+        "macro_f1": 0.045893,
+        "weighted_f1": 0.061475,
+        "balanced_accuracy": 0.142857,
+        "missing_support_labels": []
+      },
+      {
+        "fold": 9,
+        "train_rows": 16462,
+        "val_rows": 1829,
+        "unseen_val_categories": {},
+        "accuracy": 0.190815,
+        "macro_f1": 0.045783,
+        "weighted_f1": 0.061152,
+        "balanced_accuracy": 0.142857,
+        "missing_support_labels": []
+      }
+    ],
+    "oof_combined": {
+      "n_samples": 18291,
+      "accuracy": 0.191132,
+      "macro_f1": 0.045846,
+      "weighted_f1": 0.061339,
+      "balanced_accuracy": 0.142857,
+      "missing_support_labels": [],
+      "per_class": {
+        "Insufficient_Weight": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2235
+        },
+        "Normal_Weight": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2695
+        },
+        "Overweight_Level_I": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2172
+        },
+        "Overweight_Level_II": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2249
+        },
+        "Obesity_Type_I": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2608
+        },
+        "Obesity_Type_II": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2836
+        },
+        "Obesity_Type_III": {
+          "precision": 0.191132,
+          "recall": 1.0,
+          "f1": 0.320925,
+          "support": 3496
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Insufficient_Weight",
+          "Normal_Weight",
+          "Overweight_Level_I",
+          "Overweight_Level_II",
+          "Obesity_Type_I",
+          "Obesity_Type_II",
+          "Obesity_Type_III"
+        ],
+        "matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2235
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2695
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2172
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2249
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2608
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2836
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3496
+          ]
+        ],
+        "total": 18291
+      }
+    },
+    "oof_adjacent_errors": {
+      "total_samples": 18291,
+      "total_errors": 14795,
+      "error_rate": 0.808868,
+      "adjacent_errors": 2836,
+      "non_adjacent_errors": 11959,
+      "adjacent_share_of_errors_pct": 19.17,
+      "top_confused_pairs": [
+        {
+          "true_class": "Obesity_Type_II",
+          "predicted_class": "Obesity_Type_III",
+          "count": 2836,
+          "share_of_errors_pct": 19.17,
+          "ordinal_distance": 1,
+          "is_adjacent": true
+        },
+        {
+          "true_class": "Normal_Weight",
+          "predicted_class": "Obesity_Type_III",
+          "count": 2695,
+          "share_of_errors_pct": 18.22,
+          "ordinal_distance": 5,
+          "is_adjacent": false
+        },
+        {
+          "true_class": "Obesity_Type_I",
+          "predicted_class": "Obesity_Type_III",
+          "count": 2608,
+          "share_of_errors_pct": 17.63,
+          "ordinal_distance": 2,
+          "is_adjacent": false
+        },
+        {
+          "true_class": "Overweight_Level_II",
+          "predicted_class": "Obesity_Type_III",
+          "count": 2249,
+          "share_of_errors_pct": 15.2,
+          "ordinal_distance": 3,
+          "is_adjacent": false
+        },
+        {
+          "true_class": "Insufficient_Weight",
+          "predicted_class": "Obesity_Type_III",
+          "count": 2235,
+          "share_of_errors_pct": 15.11,
+          "ordinal_distance": 6,
+          "is_adjacent": false
+        },
+        {
+          "true_class": "Overweight_Level_I",
+          "predicted_class": "Obesity_Type_III",
+          "count": 2172,
+          "share_of_errors_pct": 14.68,
+          "ordinal_distance": 4,
+          "is_adjacent": false
+        }
+      ]
+    },
+    "oof_by_source": {
+      "competition_s4e2": {
+        "n_samples": 16599,
+        "accuracy": 0.19465,
+        "macro_f1": 0.046553,
+        "weighted_f1": 0.063431,
+        "balanced_accuracy": 0.142857,
+        "missing_support_labels": [],
+        "per_class": {
+          "Insufficient_Weight": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2013
+          },
+          "Normal_Weight": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2464
+          },
+          "Overweight_Level_I": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1936
+          },
+          "Overweight_Level_II": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2031
+          },
+          "Obesity_Type_I": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2334
+          },
+          "Obesity_Type_II": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2590
+          },
+          "Obesity_Type_III": {
+            "precision": 0.19465,
+            "recall": 1.0,
+            "f1": 0.32587,
+            "support": 3231
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Insufficient_Weight",
+            "Normal_Weight",
+            "Overweight_Level_I",
+            "Overweight_Level_II",
+            "Obesity_Type_I",
+            "Obesity_Type_II",
+            "Obesity_Type_III"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2013
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2464
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1936
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2031
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2334
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2590
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3231
+            ]
+          ],
+          "total": 16599
+        }
+      },
+      "original_uci": {
+        "n_samples": 1692,
+        "accuracy": 0.156619,
+        "macro_f1": 0.038689,
+        "weighted_f1": 0.042416,
+        "balanced_accuracy": 0.142857,
+        "missing_support_labels": [],
+        "per_class": {
+          "Insufficient_Weight": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 222
+          },
+          "Normal_Weight": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 231
+          },
+          "Overweight_Level_I": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 236
+          },
+          "Overweight_Level_II": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 218
+          },
+          "Obesity_Type_I": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 274
+          },
+          "Obesity_Type_II": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 246
+          },
+          "Obesity_Type_III": {
+            "precision": 0.156619,
+            "recall": 1.0,
+            "f1": 0.270823,
+            "support": 265
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Insufficient_Weight",
+            "Normal_Weight",
+            "Overweight_Level_I",
+            "Overweight_Level_II",
+            "Obesity_Type_I",
+            "Obesity_Type_II",
+            "Obesity_Type_III"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              222
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              231
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              236
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              218
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              274
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              246
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              265
+            ]
+          ],
+          "total": 1692
+        }
+      }
+    }
+  },
+  "feature_ablations": [
+    {
+      "model_name": "multinomial_logistic_regression",
+      "feature_set": "full_raw",
+      "feature_description": "All 16 raw features (8 numeric + 8 categorical, no derived BMI).",
+      "includes_weight_height": true,
+      "includes_derived_bmi": false,
+      "evaluation_scope": "dev_grouped_cv_only_locked_test_sealed",
+      "n_folds": 10,
+      "cv_fold_summary": {
+        "accuracy": {
+          "mean": 0.869225,
+          "std": 0.00598,
+          "se": 0.001891,
+          "min": 0.863313,
+          "max": 0.882449
+        },
+        "macro_f1": {
+          "mean": 0.855858,
+          "std": 0.006711,
+          "se": 0.002122,
+          "min": 0.847938,
+          "max": 0.870768
+        },
+        "weighted_f1": {
+          "mean": 0.868103,
+          "std": 0.00632,
+          "se": 0.001998,
+          "min": 0.861649,
+          "max": 0.882162
+        },
+        "balanced_accuracy": {
+          "mean": 0.856842,
+          "std": 0.00649,
+          "se": 0.002052,
+          "min": 0.849557,
+          "max": 0.871479
+        }
+      },
+      "fold_results": [
+        {
+          "fold": 0,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.882449,
+          "macro_f1": 0.870768,
+          "weighted_f1": 0.882162,
+          "balanced_accuracy": 0.871479,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 1,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.870421,
+          "macro_f1": 0.856445,
+          "weighted_f1": 0.869214,
+          "balanced_accuracy": 0.857195,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 2,
+          "train_rows": 16461,
+          "val_rows": 1830,
+          "unseen_val_categories": {},
+          "accuracy": 0.871585,
+          "macro_f1": 0.857956,
+          "weighted_f1": 0.870592,
+          "balanced_accuracy": 0.85869,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 3,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.8655,
+          "macro_f1": 0.851942,
+          "weighted_f1": 0.863766,
+          "balanced_accuracy": 0.853293,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 4,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.869328,
+          "macro_f1": 0.856285,
+          "weighted_f1": 0.868594,
+          "balanced_accuracy": 0.857037,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 5,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.866594,
+          "macro_f1": 0.8526,
+          "weighted_f1": 0.865089,
+          "balanced_accuracy": 0.853745,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 6,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.874795,
+          "macro_f1": 0.862125,
+          "weighted_f1": 0.873749,
+          "balanced_accuracy": 0.863012,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 7,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.863313,
+          "macro_f1": 0.847938,
+          "weighted_f1": 0.861933,
+          "balanced_accuracy": 0.849557,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 8,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.863313,
+          "macro_f1": 0.849283,
+          "weighted_f1": 0.861649,
+          "balanced_accuracy": 0.850642,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 9,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.864954,
+          "macro_f1": 0.853239,
+          "weighted_f1": 0.864281,
+          "balanced_accuracy": 0.853765,
+          "missing_support_labels": []
+        }
+      ],
+      "oof_combined": {
+        "n_samples": 18291,
+        "accuracy": 0.869225,
+        "macro_f1": 0.855906,
+        "weighted_f1": 0.86814,
+        "balanced_accuracy": 0.856843,
+        "missing_support_labels": [],
+        "per_class": {
+          "Insufficient_Weight": {
+            "precision": 0.888749,
+            "recall": 0.947204,
+            "f1": 0.917046,
+            "support": 2235
+          },
+          "Normal_Weight": {
+            "precision": 0.859799,
+            "recall": 0.823748,
+            "f1": 0.841387,
+            "support": 2695
+          },
+          "Overweight_Level_I": {
+            "precision": 0.747826,
+            "recall": 0.712707,
+            "f1": 0.729844,
+            "support": 2172
+          },
+          "Overweight_Level_II": {
+            "precision": 0.730822,
+            "recall": 0.715874,
+            "f1": 0.72327,
+            "support": 2249
+          },
+          "Obesity_Type_I": {
+            "precision": 0.832443,
+            "recall": 0.836273,
+            "f1": 0.834353,
+            "support": 2608
+          },
+          "Obesity_Type_II": {
+            "precision": 0.936323,
+            "recall": 0.964386,
+            "f1": 0.950148,
+            "support": 2836
+          },
+          "Obesity_Type_III": {
+            "precision": 0.992884,
+            "recall": 0.997712,
+            "f1": 0.995292,
+            "support": 3496
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Insufficient_Weight",
+            "Normal_Weight",
+            "Overweight_Level_I",
+            "Overweight_Level_II",
+            "Obesity_Type_I",
+            "Obesity_Type_II",
+            "Obesity_Type_III"
+          ],
+          "matrix": [
+            [
+              2117,
+              111,
+              5,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              252,
+              2220,
+              190,
+              29,
+              4,
+              0,
+              0
+            ],
+            [
+              10,
+              209,
+              1548,
+              345,
+              60,
+              0,
+              0
+            ],
+            [
+              0,
+              41,
+              284,
+              1610,
+              296,
+              16,
+              2
+            ],
+            [
+              2,
+              1,
+              40,
+              197,
+              2181,
+              165,
+              22
+            ],
+            [
+              0,
+              0,
+              1,
+              21,
+              78,
+              2735,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              0,
+              1,
+              4,
+              3488
+            ]
+          ],
+          "total": 18291
+        }
+      },
+      "oof_adjacent_errors": {
+        "total_samples": 18291,
+        "total_errors": 2392,
+        "error_rate": 0.130775,
+        "adjacent_errors": 2132,
+        "non_adjacent_errors": 260,
+        "adjacent_share_of_errors_pct": 89.13,
+        "top_confused_pairs": [
+          {
+            "true_class": "Overweight_Level_I",
+            "predicted_class": "Overweight_Level_II",
+            "count": 345,
+            "share_of_errors_pct": 14.42,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Overweight_Level_II",
+            "predicted_class": "Obesity_Type_I",
+            "count": 296,
+            "share_of_errors_pct": 12.37,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Overweight_Level_II",
+            "predicted_class": "Overweight_Level_I",
+            "count": 284,
+            "share_of_errors_pct": 11.87,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Normal_Weight",
+            "predicted_class": "Insufficient_Weight",
+            "count": 252,
+            "share_of_errors_pct": 10.54,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Overweight_Level_I",
+            "predicted_class": "Normal_Weight",
+            "count": 209,
+            "share_of_errors_pct": 8.74,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Obesity_Type_I",
+            "predicted_class": "Overweight_Level_II",
+            "count": 197,
+            "share_of_errors_pct": 8.24,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Normal_Weight",
+            "predicted_class": "Overweight_Level_I",
+            "count": 190,
+            "share_of_errors_pct": 7.94,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Obesity_Type_I",
+            "predicted_class": "Obesity_Type_II",
+            "count": 165,
+            "share_of_errors_pct": 6.9,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          }
+        ]
+      },
+      "oof_by_source": {
+        "competition_s4e2": {
+          "n_samples": 16599,
+          "accuracy": 0.864932,
+          "macro_f1": 0.850015,
+          "weighted_f1": 0.863759,
+          "balanced_accuracy": 0.850944,
+          "missing_support_labels": [],
+          "per_class": {
+            "Insufficient_Weight": {
+              "precision": 0.884848,
+              "recall": 0.942871,
+              "f1": 0.912939,
+              "support": 2013
+            },
+            "Normal_Weight": {
+              "precision": 0.85193,
+              "recall": 0.824269,
+              "f1": 0.837871,
+              "support": 2464
+            },
+            "Overweight_Level_I": {
+              "precision": 0.734273,
+              "recall": 0.69938,
+              "f1": 0.716402,
+              "support": 1936
+            },
+            "Overweight_Level_II": {
+              "precision": 0.724505,
+              "recall": 0.703102,
+              "f1": 0.713643,
+              "support": 2031
+            },
+            "Obesity_Type_I": {
+              "precision": 0.823529,
+              "recall": 0.827763,
+              "f1": 0.825641,
+              "support": 2334
+            },
+            "Obesity_Type_II": {
+              "precision": 0.935738,
+              "recall": 0.96139,
+              "f1": 0.948391,
+              "support": 2590
+            },
+            "Obesity_Type_III": {
+              "precision": 0.992611,
+              "recall": 0.997833,
+              "f1": 0.995215,
+              "support": 3231
+            }
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Insufficient_Weight",
+              "Normal_Weight",
+              "Overweight_Level_I",
+              "Overweight_Level_II",
+              "Obesity_Type_I",
+              "Obesity_Type_II",
+              "Obesity_Type_III"
+            ],
+            "matrix": [
+              [
+                1898,
+                108,
+                5,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                234,
+                2031,
+                171,
+                24,
+                4,
+                0,
+                0
+              ],
+              [
+                10,
+                203,
+                1354,
+                309,
+                60,
+                0,
+                0
+              ],
+              [
+                0,
+                41,
+                271,
+                1428,
+                273,
+                16,
+                2
+              ],
+              [
+                2,
+                1,
+                40,
+                188,
+                1932,
+                150,
+                21
+              ],
+              [
+                0,
+                0,
+                1,
+                21,
+                77,
+                2490,
+                1
+              ],
+              [
+                1,
+                0,
+                2,
+                0,
+                0,
+                4,
+                3224
+              ]
+            ],
+            "total": 16599
+          }
+        },
+        "original_uci": {
+          "n_samples": 1692,
+          "accuracy": 0.911348,
+          "macro_f1": 0.908207,
+          "weighted_f1": 0.910839,
+          "balanced_accuracy": 0.908926,
+          "missing_support_labels": [],
+          "per_class": {
+            "Insufficient_Weight": {
+              "precision": 0.924051,
+              "recall": 0.986486,
+              "f1": 0.954248,
+              "support": 222
+            },
+            "Normal_Weight": {
+              "precision": 0.954545,
+              "recall": 0.818182,
+              "f1": 0.881119,
+              "support": 231
+            },
+            "Overweight_Level_I": {
+              "precision": 0.858407,
+              "recall": 0.822034,
+              "f1": 0.839827,
+              "support": 236
+            },
+            "Overweight_Level_II": {
+              "precision": 0.784483,
+              "recall": 0.834862,
+              "f1": 0.808889,
+              "support": 218
+            },
+            "Obesity_Type_I": {
+              "precision": 0.908759,
+              "recall": 0.908759,
+              "f1": 0.908759,
+              "support": 274
+            },
+            "Obesity_Type_II": {
+              "precision": 0.942308,
+              "recall": 0.995935,
+              "f1": 0.968379,
+              "support": 246
+            },
+            "Obesity_Type_III": {
+              "precision": 0.996226,
+              "recall": 0.996226,
+              "f1": 0.996226,
+              "support": 265
+            }
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Insufficient_Weight",
+              "Normal_Weight",
+              "Overweight_Level_I",
+              "Overweight_Level_II",
+              "Obesity_Type_I",
+              "Obesity_Type_II",
+              "Obesity_Type_III"
+            ],
+            "matrix": [
+              [
+                219,
+                3,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                18,
+                189,
+                19,
+                5,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                6,
+                194,
+                36,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                13,
+                182,
+                23,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                9,
+                249,
+                15,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                1,
+                245,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                264
+              ]
+            ],
+            "total": 1692
+          }
+        }
+      }
+    },
+    {
+      "model_name": "tuned_xgboost",
+      "feature_set": "full_raw",
+      "feature_description": "All 16 raw features (8 numeric + 8 categorical, no derived BMI).",
+      "includes_weight_height": true,
+      "includes_derived_bmi": false,
+      "evaluation_scope": "dev_nested_grouped_cv_only_locked_test_sealed",
+      "tuning_budget": {
+        "candidate_count": 6,
+        "inner_grouped_folds": 3,
+        "inner_fits_per_outer_fold": 18,
+        "total_fits_across_outer_cv": 190,
+        "candidates": [
+          {
+            "max_depth": 4,
+            "learning_rate": 0.08,
+            "min_child_weight": 1,
+            "n_estimators": 150
+          },
+          {
+            "max_depth": 4,
+            "learning_rate": 0.12,
+            "min_child_weight": 5,
+            "n_estimators": 150
+          },
+          {
+            "max_depth": 5,
+            "learning_rate": 0.08,
+            "min_child_weight": 1,
+            "n_estimators": 150
+          },
+          {
+            "max_depth": 5,
+            "learning_rate": 0.12,
+            "min_child_weight": 3,
+            "n_estimators": 150
+          },
+          {
+            "max_depth": 6,
+            "learning_rate": 0.06,
+            "min_child_weight": 1,
+            "n_estimators": 180
+          },
+          {
+            "max_depth": 6,
+            "learning_rate": 0.1,
+            "min_child_weight": 5,
+            "n_estimators": 150
+          }
+        ],
+        "outer_fold_selected_param_counts": {
+          "d=5,lr=0.12,mcw=3,n=150": 5,
+          "d=6,lr=0.06,mcw=1,n=180": 3,
+          "d=5,lr=0.08,mcw=1,n=150": 1,
+          "d=4,lr=0.12,mcw=5,n=150": 1
+        }
+      },
+      "n_folds": 10,
+      "cv_fold_summary": {
+        "accuracy": {
+          "mean": 0.914056,
+          "std": 0.006329,
+          "se": 0.002002,
+          "min": 0.908693,
+          "max": 0.928923
+        },
+        "macro_f1": {
+          "mean": 0.905458,
+          "std": 0.007125,
+          "se": 0.002253,
+          "min": 0.899409,
+          "max": 0.922106
+        },
+        "weighted_f1": {
+          "mean": 0.913831,
+          "std": 0.006472,
+          "se": 0.002047,
+          "min": 0.907958,
+          "max": 0.92902
+        },
+        "balanced_accuracy": {
+          "mean": 0.905263,
+          "std": 0.007239,
+          "se": 0.002289,
+          "min": 0.899329,
+          "max": 0.92223
+        }
+      },
+      "fold_results": [
+        {
+          "fold": 0,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 5,
+            "learning_rate": 0.12,
+            "min_child_weight": 3,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.928923,
+          "macro_f1": 0.922106,
+          "weighted_f1": 0.92902,
+          "balanced_accuracy": 0.92223,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 1,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 6,
+            "learning_rate": 0.06,
+            "min_child_weight": 1,
+            "n_estimators": 180
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.90924,
+          "macro_f1": 0.899984,
+          "weighted_f1": 0.908757,
+          "balanced_accuracy": 0.899769,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 2,
+          "train_rows": 16461,
+          "val_rows": 1830,
+          "selected_inner_params": {
+            "max_depth": 5,
+            "learning_rate": 0.12,
+            "min_child_weight": 3,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.915847,
+          "macro_f1": 0.907753,
+          "weighted_f1": 0.915861,
+          "balanced_accuracy": 0.907071,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 3,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 6,
+            "learning_rate": 0.06,
+            "min_child_weight": 1,
+            "n_estimators": 180
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.908693,
+          "macro_f1": 0.89948,
+          "weighted_f1": 0.907958,
+          "balanced_accuracy": 0.899329,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 4,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 5,
+            "learning_rate": 0.12,
+            "min_child_weight": 3,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.918535,
+          "macro_f1": 0.909994,
+          "weighted_f1": 0.918227,
+          "balanced_accuracy": 0.910314,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 5,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 5,
+            "learning_rate": 0.12,
+            "min_child_weight": 3,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.916894,
+          "macro_f1": 0.908821,
+          "weighted_f1": 0.916711,
+          "balanced_accuracy": 0.908638,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 6,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 5,
+            "learning_rate": 0.08,
+            "min_child_weight": 1,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.911427,
+          "macro_f1": 0.902508,
+          "weighted_f1": 0.911194,
+          "balanced_accuracy": 0.902201,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 7,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 4,
+            "learning_rate": 0.12,
+            "min_child_weight": 5,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.909787,
+          "macro_f1": 0.899409,
+          "weighted_f1": 0.90954,
+          "balanced_accuracy": 0.899364,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 8,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 6,
+            "learning_rate": 0.06,
+            "min_child_weight": 1,
+            "n_estimators": 180
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.908693,
+          "macro_f1": 0.899895,
+          "weighted_f1": 0.908639,
+          "balanced_accuracy": 0.899528,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 9,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 5,
+            "learning_rate": 0.12,
+            "min_child_weight": 3,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.912521,
+          "macro_f1": 0.904631,
+          "weighted_f1": 0.912407,
+          "balanced_accuracy": 0.904188,
+          "missing_support_labels": []
+        }
+      ],
+      "oof_combined": {
+        "n_samples": 18291,
+        "accuracy": 0.914056,
+        "macro_f1": 0.905482,
+        "weighted_f1": 0.913845,
+        "balanced_accuracy": 0.905266,
+        "missing_support_labels": [],
+        "per_class": {
+          "Insufficient_Weight": {
+            "precision": 0.940572,
+            "recall": 0.941834,
+            "f1": 0.941203,
+            "support": 2235
+          },
+          "Normal_Weight": {
+            "precision": 0.877389,
+            "recall": 0.902783,
+            "f1": 0.889905,
+            "support": 2695
+          },
+          "Overweight_Level_I": {
+            "precision": 0.828558,
+            "recall": 0.785451,
+            "f1": 0.806429,
+            "support": 2172
+          },
+          "Overweight_Level_II": {
+            "precision": 0.820759,
+            "recall": 0.836816,
+            "f1": 0.82871,
+            "support": 2249
+          },
+          "Obesity_Type_I": {
+            "precision": 0.906698,
+            "recall": 0.898006,
+            "f1": 0.902331,
+            "support": 2608
+          },
+          "Obesity_Type_II": {
+            "precision": 0.970495,
+            "recall": 0.97426,
+            "f1": 0.972374,
+            "support": 2836
+          },
+          "Obesity_Type_III": {
+            "precision": 0.997141,
+            "recall": 0.997712,
+            "f1": 0.997426,
+            "support": 3496
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Insufficient_Weight",
+            "Normal_Weight",
+            "Overweight_Level_I",
+            "Overweight_Level_II",
+            "Obesity_Type_I",
+            "Obesity_Type_II",
+            "Obesity_Type_III"
+          ],
+          "matrix": [
+            [
+              2105,
+              119,
+              8,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              115,
+              2433,
+              118,
+              27,
+              2,
+              0,
+              0
+            ],
+            [
+              14,
+              185,
+              1706,
+              225,
+              42,
+              0,
+              0
+            ],
+            [
+              1,
+              32,
+              186,
+              1882,
+              138,
+              10,
+              0
+            ],
+            [
+              2,
+              3,
+              41,
+              142,
+              2342,
+              70,
+              8
+            ],
+            [
+              0,
+              0,
+              0,
+              15,
+              56,
+              2763,
+              2
+            ],
+            [
+              1,
+              1,
+              0,
+              1,
+              2,
+              3,
+              3488
+            ]
+          ],
+          "total": 18291
+        }
+      },
+      "oof_adjacent_errors": {
+        "total_samples": 18291,
+        "total_errors": 1572,
+        "error_rate": 0.085944,
+        "adjacent_errors": 1359,
+        "non_adjacent_errors": 213,
+        "adjacent_share_of_errors_pct": 86.45,
+        "top_confused_pairs": [
+          {
+            "true_class": "Overweight_Level_I",
+            "predicted_class": "Overweight_Level_II",
+            "count": 225,
+            "share_of_errors_pct": 14.31,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Overweight_Level_II",
+            "predicted_class": "Overweight_Level_I",
+            "count": 186,
+            "share_of_errors_pct": 11.83,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Overweight_Level_I",
+            "predicted_class": "Normal_Weight",
+            "count": 185,
+            "share_of_errors_pct": 11.77,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Obesity_Type_I",
+            "predicted_class": "Overweight_Level_II",
+            "count": 142,
+            "share_of_errors_pct": 9.03,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Overweight_Level_II",
+            "predicted_class": "Obesity_Type_I",
+            "count": 138,
+            "share_of_errors_pct": 8.78,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Insufficient_Weight",
+            "predicted_class": "Normal_Weight",
+            "count": 119,
+            "share_of_errors_pct": 7.57,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Normal_Weight",
+            "predicted_class": "Overweight_Level_I",
+            "count": 118,
+            "share_of_errors_pct": 7.51,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Normal_Weight",
+            "predicted_class": "Insufficient_Weight",
+            "count": 115,
+            "share_of_errors_pct": 7.32,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          }
+        ]
+      },
+      "oof_by_source": {
+        "competition_s4e2": {
+          "n_samples": 16599,
+          "accuracy": 0.909332,
+          "macro_f1": 0.899388,
+          "weighted_f1": 0.909041,
+          "balanced_accuracy": 0.899045,
+          "missing_support_labels": [],
+          "per_class": {
+            "Insufficient_Weight": {
+              "precision": 0.937407,
+              "recall": 0.937407,
+              "f1": 0.937407,
+              "support": 2013
+            },
+            "Normal_Weight": {
+              "precision": 0.870754,
+              "recall": 0.905032,
+              "f1": 0.887562,
+              "support": 2464
+            },
+            "Overweight_Level_I": {
+              "precision": 0.818785,
+              "recall": 0.765496,
+              "f1": 0.791244,
+              "support": 1936
+            },
+            "Overweight_Level_II": {
+              "precision": 0.808285,
+              "recall": 0.826194,
+              "f1": 0.817141,
+              "support": 2031
+            },
+            "Obesity_Type_I": {
+              "precision": 0.89948,
+              "recall": 0.88946,
+              "f1": 0.894442,
+              "support": 2334
+            },
+            "Obesity_Type_II": {
+              "precision": 0.969207,
+              "recall": 0.972201,
+              "f1": 0.970702,
+              "support": 2590
+            },
+            "Obesity_Type_III": {
+              "precision": 0.996907,
+              "recall": 0.997524,
+              "f1": 0.997215,
+              "support": 3231
+            }
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Insufficient_Weight",
+              "Normal_Weight",
+              "Overweight_Level_I",
+              "Overweight_Level_II",
+              "Obesity_Type_I",
+              "Obesity_Type_II",
+              "Obesity_Type_III"
+            ],
+            "matrix": [
+              [
+                1887,
+                115,
+                8,
+                1,
+                1,
+                1,
+                0
+              ],
+              [
+                108,
+                2230,
+                99,
+                25,
+                2,
+                0,
+                0
+              ],
+              [
+                14,
+                180,
+                1482,
+                219,
+                41,
+                0,
+                0
+              ],
+              [
+                1,
+                32,
+                180,
+                1678,
+                131,
+                9,
+                0
+              ],
+              [
+                2,
+                3,
+                41,
+                137,
+                2076,
+                67,
+                8
+              ],
+              [
+                0,
+                0,
+                0,
+                15,
+                55,
+                2518,
+                2
+              ],
+              [
+                1,
+                1,
+                0,
+                1,
+                2,
+                3,
+                3223
+              ]
+            ],
+            "total": 16599
+          }
+        },
+        "original_uci": {
+          "n_samples": 1692,
+          "accuracy": 0.960402,
+          "macro_f1": 0.958921,
+          "weighted_f1": 0.960248,
+          "balanced_accuracy": 0.95892,
+          "missing_support_labels": [],
+          "per_class": {
+            "Insufficient_Weight": {
+              "precision": 0.968889,
+              "recall": 0.981982,
+              "f1": 0.975391,
+              "support": 222
+            },
+            "Normal_Weight": {
+              "precision": 0.957547,
+              "recall": 0.878788,
+              "f1": 0.916479,
+              "support": 231
+            },
+            "Overweight_Level_I": {
+              "precision": 0.899598,
+              "recall": 0.949153,
+              "f1": 0.923711,
+              "support": 236
+            },
+            "Overweight_Level_II": {
+              "precision": 0.940092,
+              "recall": 0.93578,
+              "f1": 0.937931,
+              "support": 218
+            },
+            "Obesity_Type_I": {
+              "precision": 0.967273,
+              "recall": 0.970803,
+              "f1": 0.969035,
+              "support": 274
+            },
+            "Obesity_Type_II": {
+              "precision": 0.983936,
+              "recall": 0.995935,
+              "f1": 0.989899,
+              "support": 246
+            },
+            "Obesity_Type_III": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 265
+            }
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Insufficient_Weight",
+              "Normal_Weight",
+              "Overweight_Level_I",
+              "Overweight_Level_II",
+              "Obesity_Type_I",
+              "Obesity_Type_II",
+              "Obesity_Type_III"
+            ],
+            "matrix": [
+              [
+                218,
+                4,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                7,
+                203,
+                19,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                5,
+                224,
+                6,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                6,
+                204,
+                7,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                5,
+                266,
+                3,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                1,
+                245,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                265
+              ]
+            ],
+            "total": 1692
+          }
+        }
+      }
+    },
+    {
+      "model_name": "multinomial_logistic_regression",
+      "feature_set": "full_plus_bmi",
+      "feature_description": "All 16 raw features plus fold-local derived BMI = Weight / Height^2.",
+      "includes_weight_height": true,
+      "includes_derived_bmi": true,
+      "evaluation_scope": "dev_grouped_cv_only_locked_test_sealed",
+      "n_folds": 10,
+      "cv_fold_summary": {
+        "accuracy": {
+          "mean": 0.873052,
+          "std": 0.00594,
+          "se": 0.001878,
+          "min": 0.864407,
+          "max": 0.88573
+        },
+        "macro_f1": {
+          "mean": 0.860178,
+          "std": 0.006674,
+          "se": 0.00211,
+          "min": 0.849362,
+          "max": 0.874448
+        },
+        "weighted_f1": {
+          "mean": 0.872127,
+          "std": 0.006191,
+          "se": 0.001958,
+          "min": 0.863388,
+          "max": 0.885614
+        },
+        "balanced_accuracy": {
+          "mean": 0.861058,
+          "std": 0.006404,
+          "se": 0.002025,
+          "min": 0.850884,
+          "max": 0.874964
+        }
+      },
+      "fold_results": [
+        {
+          "fold": 0,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.88573,
+          "macro_f1": 0.874448,
+          "weighted_f1": 0.885614,
+          "balanced_accuracy": 0.874964,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 1,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.877529,
+          "macro_f1": 0.864468,
+          "weighted_f1": 0.876486,
+          "balanced_accuracy": 0.865009,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 2,
+          "train_rows": 16461,
+          "val_rows": 1830,
+          "unseen_val_categories": {},
+          "accuracy": 0.874863,
+          "macro_f1": 0.861758,
+          "weighted_f1": 0.874074,
+          "balanced_accuracy": 0.862387,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 3,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.869874,
+          "macro_f1": 0.856912,
+          "weighted_f1": 0.868478,
+          "balanced_accuracy": 0.858204,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 4,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.873701,
+          "macro_f1": 0.860996,
+          "weighted_f1": 0.872788,
+          "balanced_accuracy": 0.861755,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 5,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.874795,
+          "macro_f1": 0.861922,
+          "weighted_f1": 0.873523,
+          "balanced_accuracy": 0.862915,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 6,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.872608,
+          "macro_f1": 0.859713,
+          "weighted_f1": 0.871711,
+          "balanced_accuracy": 0.860531,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 7,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.864407,
+          "macro_f1": 0.849362,
+          "weighted_f1": 0.863388,
+          "balanced_accuracy": 0.850884,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 8,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.867141,
+          "macro_f1": 0.8537,
+          "weighted_f1": 0.865723,
+          "balanced_accuracy": 0.854852,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 9,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.869874,
+          "macro_f1": 0.858506,
+          "weighted_f1": 0.86948,
+          "balanced_accuracy": 0.859076,
+          "missing_support_labels": []
+        }
+      ],
+      "oof_combined": {
+        "n_samples": 18291,
+        "accuracy": 0.873052,
+        "macro_f1": 0.860223,
+        "weighted_f1": 0.872162,
+        "balanced_accuracy": 0.86106,
+        "missing_support_labels": [],
+        "per_class": {
+          "Insufficient_Weight": {
+            "precision": 0.893959,
+            "recall": 0.946756,
+            "f1": 0.9196,
+            "support": 2235
+          },
+          "Normal_Weight": {
+            "precision": 0.866383,
+            "recall": 0.830056,
+            "f1": 0.84783,
+            "support": 2695
+          },
+          "Overweight_Level_I": {
+            "precision": 0.752276,
+            "recall": 0.722836,
+            "f1": 0.737262,
+            "support": 2172
+          },
+          "Overweight_Level_II": {
+            "precision": 0.736343,
+            "recall": 0.725211,
+            "f1": 0.730735,
+            "support": 2249
+          },
+          "Obesity_Type_I": {
+            "precision": 0.836898,
+            "recall": 0.840107,
+            "f1": 0.8385,
+            "support": 2608
+          },
+          "Obesity_Type_II": {
+            "precision": 0.938593,
+            "recall": 0.964739,
+            "f1": 0.951487,
+            "support": 2836
+          },
+          "Obesity_Type_III": {
+            "precision": 0.994582,
+            "recall": 0.997712,
+            "f1": 0.996145,
+            "support": 3496
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Insufficient_Weight",
+            "Normal_Weight",
+            "Overweight_Level_I",
+            "Overweight_Level_II",
+            "Obesity_Type_I",
+            "Obesity_Type_II",
+            "Obesity_Type_III"
+          ],
+          "matrix": [
+            [
+              2116,
+              112,
+              5,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              238,
+              2237,
+              196,
+              20,
+              4,
+              0,
+              0
+            ],
+            [
+              10,
+              194,
+              1570,
+              344,
+              54,
+              0,
+              0
+            ],
+            [
+              0,
+              38,
+              274,
+              1631,
+              290,
+              16,
+              0
+            ],
+            [
+              2,
+              1,
+              39,
+              199,
+              2191,
+              158,
+              18
+            ],
+            [
+              0,
+              0,
+              1,
+              20,
+              78,
+              2736,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              0,
+              1,
+              4,
+              3488
+            ]
+          ],
+          "total": 18291
+        }
+      },
+      "oof_adjacent_errors": {
+        "total_samples": 18291,
+        "total_errors": 2322,
+        "error_rate": 0.126948,
+        "adjacent_errors": 2088,
+        "non_adjacent_errors": 234,
+        "adjacent_share_of_errors_pct": 89.92,
+        "top_confused_pairs": [
+          {
+            "true_class": "Overweight_Level_I",
+            "predicted_class": "Overweight_Level_II",
+            "count": 344,
+            "share_of_errors_pct": 14.81,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Overweight_Level_II",
+            "predicted_class": "Obesity_Type_I",
+            "count": 290,
+            "share_of_errors_pct": 12.49,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Overweight_Level_II",
+            "predicted_class": "Overweight_Level_I",
+            "count": 274,
+            "share_of_errors_pct": 11.8,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Normal_Weight",
+            "predicted_class": "Insufficient_Weight",
+            "count": 238,
+            "share_of_errors_pct": 10.25,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Obesity_Type_I",
+            "predicted_class": "Overweight_Level_II",
+            "count": 199,
+            "share_of_errors_pct": 8.57,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Normal_Weight",
+            "predicted_class": "Overweight_Level_I",
+            "count": 196,
+            "share_of_errors_pct": 8.44,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Overweight_Level_I",
+            "predicted_class": "Normal_Weight",
+            "count": 194,
+            "share_of_errors_pct": 8.35,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Obesity_Type_I",
+            "predicted_class": "Obesity_Type_II",
+            "count": 158,
+            "share_of_errors_pct": 6.8,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          }
+        ]
+      },
+      "oof_by_source": {
+        "competition_s4e2": {
+          "n_samples": 16599,
+          "accuracy": 0.868787,
+          "macro_f1": 0.854442,
+          "weighted_f1": 0.867847,
+          "balanced_accuracy": 0.855266,
+          "missing_support_labels": [],
+          "per_class": {
+            "Insufficient_Weight": {
+              "precision": 0.890141,
+              "recall": 0.941878,
+              "f1": 0.915279,
+              "support": 2013
+            },
+            "Normal_Weight": {
+              "precision": 0.858883,
+              "recall": 0.829951,
+              "f1": 0.844169,
+              "support": 2464
+            },
+            "Overweight_Level_I": {
+              "precision": 0.73927,
+              "recall": 0.711777,
+              "f1": 0.725263,
+              "support": 1936
+            },
+            "Overweight_Level_II": {
+              "precision": 0.729335,
+              "recall": 0.712457,
+              "f1": 0.720797,
+              "support": 2031
+            },
+            "Obesity_Type_I": {
+              "precision": 0.828352,
+              "recall": 0.831191,
+              "f1": 0.829769,
+              "support": 2334
+            },
+            "Obesity_Type_II": {
+              "precision": 0.937877,
+              "recall": 0.961776,
+              "f1": 0.949676,
+              "support": 2590
+            },
+            "Obesity_Type_III": {
+              "precision": 0.994448,
+              "recall": 0.997833,
+              "f1": 0.996138,
+              "support": 3231
+            }
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Insufficient_Weight",
+              "Normal_Weight",
+              "Overweight_Level_I",
+              "Overweight_Level_II",
+              "Obesity_Type_I",
+              "Obesity_Type_II",
+              "Obesity_Type_III"
+            ],
+            "matrix": [
+              [
+                1896,
+                110,
+                5,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                221,
+                2045,
+                176,
+                18,
+                4,
+                0,
+                0
+              ],
+              [
+                10,
+                187,
+                1378,
+                307,
+                54,
+                0,
+                0
+              ],
+              [
+                0,
+                38,
+                263,
+                1447,
+                267,
+                16,
+                0
+              ],
+              [
+                2,
+                1,
+                39,
+                191,
+                1940,
+                144,
+                17
+              ],
+              [
+                0,
+                0,
+                1,
+                20,
+                77,
+                2491,
+                1
+              ],
+              [
+                1,
+                0,
+                2,
+                0,
+                0,
+                4,
+                3224
+              ]
+            ],
+            "total": 16599
+          }
+        },
+        "original_uci": {
+          "n_samples": 1692,
+          "accuracy": 0.914894,
+          "macro_f1": 0.911849,
+          "weighted_f1": 0.914323,
+          "balanced_accuracy": 0.912568,
+          "missing_support_labels": [],
+          "per_class": {
+            "Insufficient_Weight": {
+              "precision": 0.92827,
+              "recall": 0.990991,
+              "f1": 0.958606,
+              "support": 222
+            },
+            "Normal_Weight": {
+              "precision": 0.955224,
+              "recall": 0.831169,
+              "f1": 0.888889,
+              "support": 231
+            },
+            "Overweight_Level_I": {
+              "precision": 0.860987,
+              "recall": 0.813559,
+              "f1": 0.836601,
+              "support": 236
+            },
+            "Overweight_Level_II": {
+              "precision": 0.796537,
+              "recall": 0.844037,
+              "f1": 0.819599,
+              "support": 218
+            },
+            "Obesity_Type_I": {
+              "precision": 0.90942,
+              "recall": 0.916058,
+              "f1": 0.912727,
+              "support": 274
+            },
+            "Obesity_Type_II": {
+              "precision": 0.945946,
+              "recall": 0.995935,
+              "f1": 0.970297,
+              "support": 246
+            },
+            "Obesity_Type_III": {
+              "precision": 0.996226,
+              "recall": 0.996226,
+              "f1": 0.996226,
+              "support": 265
+            }
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Insufficient_Weight",
+              "Normal_Weight",
+              "Overweight_Level_I",
+              "Overweight_Level_II",
+              "Obesity_Type_I",
+              "Obesity_Type_II",
+              "Obesity_Type_III"
+            ],
+            "matrix": [
+              [
+                220,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                17,
+                192,
+                20,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                7,
+                192,
+                37,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                11,
+                184,
+                23,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                8,
+                251,
+                14,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                1,
+                245,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                264
+              ]
+            ],
+            "total": 1692
+          }
+        }
+      }
+    },
+    {
+      "model_name": "tuned_xgboost",
+      "feature_set": "full_plus_bmi",
+      "feature_description": "All 16 raw features plus fold-local derived BMI = Weight / Height^2.",
+      "includes_weight_height": true,
+      "includes_derived_bmi": true,
+      "evaluation_scope": "dev_nested_grouped_cv_only_locked_test_sealed",
+      "tuning_budget": {
+        "candidate_count": 6,
+        "inner_grouped_folds": 3,
+        "inner_fits_per_outer_fold": 18,
+        "total_fits_across_outer_cv": 190,
+        "candidates": [
+          {
+            "max_depth": 4,
+            "learning_rate": 0.08,
+            "min_child_weight": 1,
+            "n_estimators": 150
+          },
+          {
+            "max_depth": 4,
+            "learning_rate": 0.12,
+            "min_child_weight": 5,
+            "n_estimators": 150
+          },
+          {
+            "max_depth": 5,
+            "learning_rate": 0.08,
+            "min_child_weight": 1,
+            "n_estimators": 150
+          },
+          {
+            "max_depth": 5,
+            "learning_rate": 0.12,
+            "min_child_weight": 3,
+            "n_estimators": 150
+          },
+          {
+            "max_depth": 6,
+            "learning_rate": 0.06,
+            "min_child_weight": 1,
+            "n_estimators": 180
+          },
+          {
+            "max_depth": 6,
+            "learning_rate": 0.1,
+            "min_child_weight": 5,
+            "n_estimators": 150
+          }
+        ],
+        "outer_fold_selected_param_counts": {
+          "d=6,lr=0.1,mcw=5,n=150": 3,
+          "d=4,lr=0.12,mcw=5,n=150": 2,
+          "d=5,lr=0.12,mcw=3,n=150": 3,
+          "d=6,lr=0.06,mcw=1,n=180": 2
+        }
+      },
+      "n_folds": 10,
+      "cv_fold_summary": {
+        "accuracy": {
+          "mean": 0.913509,
+          "std": 0.006545,
+          "se": 0.00207,
+          "min": 0.90596,
+          "max": 0.928923
+        },
+        "macro_f1": {
+          "mean": 0.904958,
+          "std": 0.00746,
+          "se": 0.002359,
+          "min": 0.896082,
+          "max": 0.922211
+        },
+        "weighted_f1": {
+          "mean": 0.913291,
+          "std": 0.006731,
+          "se": 0.002129,
+          "min": 0.905511,
+          "max": 0.929053
+        },
+        "balanced_accuracy": {
+          "mean": 0.904802,
+          "std": 0.007568,
+          "se": 0.002393,
+          "min": 0.895819,
+          "max": 0.922644
+        }
+      },
+      "fold_results": [
+        {
+          "fold": 0,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 6,
+            "learning_rate": 0.1,
+            "min_child_weight": 5,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.928923,
+          "macro_f1": 0.922211,
+          "weighted_f1": 0.929053,
+          "balanced_accuracy": 0.922644,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 1,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 4,
+            "learning_rate": 0.12,
+            "min_child_weight": 5,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.90596,
+          "macro_f1": 0.896082,
+          "weighted_f1": 0.905511,
+          "balanced_accuracy": 0.895819,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 2,
+          "train_rows": 16461,
+          "val_rows": 1830,
+          "selected_inner_params": {
+            "max_depth": 5,
+            "learning_rate": 0.12,
+            "min_child_weight": 3,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.913661,
+          "macro_f1": 0.905558,
+          "weighted_f1": 0.913709,
+          "balanced_accuracy": 0.90478,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 3,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 6,
+            "learning_rate": 0.06,
+            "min_child_weight": 1,
+            "n_estimators": 180
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.908147,
+          "macro_f1": 0.899168,
+          "weighted_f1": 0.907477,
+          "balanced_accuracy": 0.899293,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 4,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 5,
+            "learning_rate": 0.12,
+            "min_child_weight": 3,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.915801,
+          "macro_f1": 0.906737,
+          "weighted_f1": 0.915553,
+          "balanced_accuracy": 0.907177,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 5,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 5,
+            "learning_rate": 0.12,
+            "min_child_weight": 3,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.913067,
+          "macro_f1": 0.904733,
+          "weighted_f1": 0.912861,
+          "balanced_accuracy": 0.904504,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 6,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 6,
+            "learning_rate": 0.1,
+            "min_child_weight": 5,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.91088,
+          "macro_f1": 0.901954,
+          "weighted_f1": 0.910667,
+          "balanced_accuracy": 0.901735,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 7,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 6,
+            "learning_rate": 0.1,
+            "min_child_weight": 5,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.912521,
+          "macro_f1": 0.902875,
+          "weighted_f1": 0.912234,
+          "balanced_accuracy": 0.902645,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 8,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 6,
+            "learning_rate": 0.06,
+            "min_child_weight": 1,
+            "n_estimators": 180
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.908147,
+          "macro_f1": 0.89905,
+          "weighted_f1": 0.90786,
+          "balanced_accuracy": 0.898953,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 9,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 4,
+            "learning_rate": 0.12,
+            "min_child_weight": 5,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.917988,
+          "macro_f1": 0.911208,
+          "weighted_f1": 0.917985,
+          "balanced_accuracy": 0.910472,
+          "missing_support_labels": []
+        }
+      ],
+      "oof_combined": {
+        "n_samples": 18291,
+        "accuracy": 0.913509,
+        "macro_f1": 0.904978,
+        "weighted_f1": 0.913299,
+        "balanced_accuracy": 0.904807,
+        "missing_support_labels": [],
+        "per_class": {
+          "Insufficient_Weight": {
+            "precision": 0.937194,
+            "recall": 0.941387,
+            "f1": 0.939286,
+            "support": 2235
+          },
+          "Normal_Weight": {
+            "precision": 0.880711,
+            "recall": 0.901299,
+            "f1": 0.890886,
+            "support": 2695
+          },
+          "Overweight_Level_I": {
+            "precision": 0.828434,
+            "recall": 0.791436,
+            "f1": 0.809513,
+            "support": 2172
+          },
+          "Overweight_Level_II": {
+            "precision": 0.822212,
+            "recall": 0.832815,
+            "f1": 0.82748,
+            "support": 2249
+          },
+          "Obesity_Type_I": {
+            "precision": 0.904136,
+            "recall": 0.896856,
+            "f1": 0.900481,
+            "support": 2608
+          },
+          "Obesity_Type_II": {
+            "precision": 0.967708,
+            "recall": 0.972144,
+            "f1": 0.969921,
+            "support": 2836
+          },
+          "Obesity_Type_III": {
+            "precision": 0.996856,
+            "recall": 0.997712,
+            "f1": 0.997284,
+            "support": 3496
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Insufficient_Weight",
+            "Normal_Weight",
+            "Overweight_Level_I",
+            "Overweight_Level_II",
+            "Obesity_Type_I",
+            "Obesity_Type_II",
+            "Obesity_Type_III"
+          ],
+          "matrix": [
+            [
+              2104,
+              120,
+              8,
+              2,
+              0,
+              1,
+              0
+            ],
+            [
+              123,
+              2429,
+              118,
+              22,
+              3,
+              0,
+              0
+            ],
+            [
+              14,
+              173,
+              1719,
+              225,
+              41,
+              0,
+              0
+            ],
+            [
+              1,
+              33,
+              189,
+              1873,
+              140,
+              13,
+              0
+            ],
+            [
+              2,
+              3,
+              39,
+              142,
+              2339,
+              75,
+              8
+            ],
+            [
+              0,
+              0,
+              0,
+              14,
+              62,
+              2757,
+              3
+            ],
+            [
+              1,
+              0,
+              2,
+              0,
+              2,
+              3,
+              3488
+            ]
+          ],
+          "total": 18291
+        }
+      },
+      "oof_adjacent_errors": {
+        "total_samples": 18291,
+        "total_errors": 1582,
+        "error_rate": 0.086491,
+        "adjacent_errors": 1373,
+        "non_adjacent_errors": 209,
+        "adjacent_share_of_errors_pct": 86.79,
+        "top_confused_pairs": [
+          {
+            "true_class": "Overweight_Level_I",
+            "predicted_class": "Overweight_Level_II",
+            "count": 225,
+            "share_of_errors_pct": 14.22,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Overweight_Level_II",
+            "predicted_class": "Overweight_Level_I",
+            "count": 189,
+            "share_of_errors_pct": 11.95,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Overweight_Level_I",
+            "predicted_class": "Normal_Weight",
+            "count": 173,
+            "share_of_errors_pct": 10.94,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Obesity_Type_I",
+            "predicted_class": "Overweight_Level_II",
+            "count": 142,
+            "share_of_errors_pct": 8.98,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Overweight_Level_II",
+            "predicted_class": "Obesity_Type_I",
+            "count": 140,
+            "share_of_errors_pct": 8.85,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Normal_Weight",
+            "predicted_class": "Insufficient_Weight",
+            "count": 123,
+            "share_of_errors_pct": 7.77,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Insufficient_Weight",
+            "predicted_class": "Normal_Weight",
+            "count": 120,
+            "share_of_errors_pct": 7.59,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Normal_Weight",
+            "predicted_class": "Overweight_Level_I",
+            "count": 118,
+            "share_of_errors_pct": 7.46,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          }
+        ]
+      },
+      "oof_by_source": {
+        "competition_s4e2": {
+          "n_samples": 16599,
+          "accuracy": 0.907886,
+          "macro_f1": 0.897935,
+          "weighted_f1": 0.907607,
+          "balanced_accuracy": 0.897648,
+          "missing_support_labels": [],
+          "per_class": {
+            "Insufficient_Weight": {
+              "precision": 0.933135,
+              "recall": 0.935917,
+              "f1": 0.934524,
+              "support": 2013
+            },
+            "Normal_Weight": {
+              "precision": 0.872642,
+              "recall": 0.900974,
+              "f1": 0.886581,
+              "support": 2464
+            },
+            "Overweight_Level_I": {
+              "precision": 0.816393,
+              "recall": 0.771694,
+              "f1": 0.793415,
+              "support": 1936
+            },
+            "Overweight_Level_II": {
+              "precision": 0.809431,
+              "recall": 0.819793,
+              "f1": 0.814579,
+              "support": 2031
+            },
+            "Obesity_Type_I": {
+              "precision": 0.894646,
+              "recall": 0.887746,
+              "f1": 0.891183,
+              "support": 2334
+            },
+            "Obesity_Type_II": {
+              "precision": 0.966526,
+              "recall": 0.969884,
+              "f1": 0.968202,
+              "support": 2590
+            },
+            "Obesity_Type_III": {
+              "precision": 0.996599,
+              "recall": 0.997524,
+              "f1": 0.997061,
+              "support": 3231
+            }
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Insufficient_Weight",
+              "Normal_Weight",
+              "Overweight_Level_I",
+              "Overweight_Level_II",
+              "Obesity_Type_I",
+              "Obesity_Type_II",
+              "Obesity_Type_III"
+            ],
+            "matrix": [
+              [
+                1884,
+                118,
+                8,
+                2,
+                0,
+                1,
+                0
+              ],
+              [
+                117,
+                2220,
+                103,
+                21,
+                3,
+                0,
+                0
+              ],
+              [
+                14,
+                170,
+                1494,
+                217,
+                41,
+                0,
+                0
+              ],
+              [
+                1,
+                33,
+                184,
+                1665,
+                137,
+                11,
+                0
+              ],
+              [
+                2,
+                3,
+                39,
+                138,
+                2072,
+                72,
+                8
+              ],
+              [
+                0,
+                0,
+                0,
+                14,
+                61,
+                2512,
+                3
+              ],
+              [
+                1,
+                0,
+                2,
+                0,
+                2,
+                3,
+                3223
+              ]
+            ],
+            "total": 16599
+          }
+        },
+        "original_uci": {
+          "n_samples": 1692,
+          "accuracy": 0.968676,
+          "macro_f1": 0.967478,
+          "weighted_f1": 0.968607,
+          "balanced_accuracy": 0.967666,
+          "missing_support_labels": [],
+          "per_class": {
+            "Insufficient_Weight": {
+              "precision": 0.973451,
+              "recall": 0.990991,
+              "f1": 0.982143,
+              "support": 222
+            },
+            "Normal_Weight": {
+              "precision": 0.976636,
+              "recall": 0.904762,
+              "f1": 0.939326,
+              "support": 231
+            },
+            "Overweight_Level_I": {
+              "precision": 0.918367,
+              "recall": 0.95339,
+              "f1": 0.935551,
+              "support": 236
+            },
+            "Overweight_Level_II": {
+              "precision": 0.941176,
+              "recall": 0.954128,
+              "f1": 0.947608,
+              "support": 218
+            },
+            "Obesity_Type_I": {
+              "precision": 0.98524,
+              "recall": 0.974453,
+              "f1": 0.979817,
+              "support": 274
+            },
+            "Obesity_Type_II": {
+              "precision": 0.98,
+              "recall": 0.995935,
+              "f1": 0.987903,
+              "support": 246
+            },
+            "Obesity_Type_III": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 265
+            }
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Insufficient_Weight",
+              "Normal_Weight",
+              "Overweight_Level_I",
+              "Overweight_Level_II",
+              "Obesity_Type_I",
+              "Obesity_Type_II",
+              "Obesity_Type_III"
+            ],
+            "matrix": [
+              [
+                220,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                6,
+                209,
+                15,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                225,
+                8,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                5,
+                208,
+                3,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                4,
+                267,
+                3,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                1,
+                245,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                265
+              ]
+            ],
+            "total": 1692
+          }
+        }
+      }
+    },
+    {
+      "model_name": "multinomial_logistic_regression",
+      "feature_set": "without_weight_height",
+      "feature_description": "14 lifestyle and demographic features with Weight, Height, and BMI removed.",
+      "includes_weight_height": false,
+      "includes_derived_bmi": false,
+      "evaluation_scope": "dev_grouped_cv_only_locked_test_sealed",
+      "n_folds": 10,
+      "cv_fold_summary": {
+        "accuracy": {
+          "mean": 0.625335,
+          "std": 0.011556,
+          "se": 0.003654,
+          "min": 0.604702,
+          "max": 0.641881
+        },
+        "macro_f1": {
+          "mean": 0.574239,
+          "std": 0.012873,
+          "se": 0.004071,
+          "min": 0.55318,
+          "max": 0.593074
+        },
+        "weighted_f1": {
+          "mean": 0.603151,
+          "std": 0.01195,
+          "se": 0.003779,
+          "min": 0.58205,
+          "max": 0.620399
+        },
+        "balanced_accuracy": {
+          "mean": 0.590254,
+          "std": 0.012681,
+          "se": 0.00401,
+          "min": 0.569138,
+          "max": 0.608816
+        }
+      },
+      "fold_results": [
+        {
+          "fold": 0,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.629306,
+          "macro_f1": 0.580835,
+          "weighted_f1": 0.609312,
+          "balanced_accuracy": 0.595273,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 1,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.613997,
+          "macro_f1": 0.560224,
+          "weighted_f1": 0.590972,
+          "balanced_accuracy": 0.576851,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 2,
+          "train_rows": 16461,
+          "val_rows": 1830,
+          "unseen_val_categories": {},
+          "accuracy": 0.627322,
+          "macro_f1": 0.577463,
+          "weighted_f1": 0.606058,
+          "balanced_accuracy": 0.592734,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 3,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.627119,
+          "macro_f1": 0.574338,
+          "weighted_f1": 0.603225,
+          "balanced_accuracy": 0.592324,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 4,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.639147,
+          "macro_f1": 0.588786,
+          "weighted_f1": 0.615916,
+          "balanced_accuracy": 0.605053,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 5,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.621651,
+          "macro_f1": 0.567271,
+          "weighted_f1": 0.597782,
+          "balanced_accuracy": 0.585163,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 6,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.615637,
+          "macro_f1": 0.564074,
+          "weighted_f1": 0.59407,
+          "balanced_accuracy": 0.578819,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 7,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.641881,
+          "macro_f1": 0.593074,
+          "weighted_f1": 0.620399,
+          "balanced_accuracy": 0.608816,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 8,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.632586,
+          "macro_f1": 0.583145,
+          "weighted_f1": 0.611727,
+          "balanced_accuracy": 0.598365,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 9,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.604702,
+          "macro_f1": 0.55318,
+          "weighted_f1": 0.58205,
+          "balanced_accuracy": 0.569138,
+          "missing_support_labels": []
+        }
+      ],
+      "oof_combined": {
+        "n_samples": 18291,
+        "accuracy": 0.625335,
+        "macro_f1": 0.574302,
+        "weighted_f1": 0.603202,
+        "balanced_accuracy": 0.590252,
+        "missing_support_labels": [],
+        "per_class": {
+          "Insufficient_Weight": {
+            "precision": 0.587212,
+            "recall": 0.649217,
+            "f1": 0.61666,
+            "support": 2235
+          },
+          "Normal_Weight": {
+            "precision": 0.46548,
+            "recall": 0.397774,
+            "f1": 0.428972,
+            "support": 2695
+          },
+          "Overweight_Level_I": {
+            "precision": 0.550841,
+            "recall": 0.316759,
+            "f1": 0.402222,
+            "support": 2172
+          },
+          "Overweight_Level_II": {
+            "precision": 0.452548,
+            "recall": 0.228991,
+            "f1": 0.304104,
+            "support": 2249
+          },
+          "Obesity_Type_I": {
+            "precision": 0.515031,
+            "recall": 0.643788,
+            "f1": 0.572256,
+            "support": 2608
+          },
+          "Obesity_Type_II": {
+            "precision": 0.611084,
+            "recall": 0.898096,
+            "f1": 0.727299,
+            "support": 2836
+          },
+          "Obesity_Type_III": {
+            "precision": 0.941653,
+            "recall": 0.99714,
+            "f1": 0.968602,
+            "support": 3496
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Insufficient_Weight",
+            "Normal_Weight",
+            "Overweight_Level_I",
+            "Overweight_Level_II",
+            "Obesity_Type_I",
+            "Obesity_Type_II",
+            "Obesity_Type_III"
+          ],
+          "matrix": [
+            [
+              1451,
+              457,
+              82,
+              22,
+              141,
+              65,
+              17
+            ],
+            [
+              693,
+              1072,
+              259,
+              180,
+              228,
+              163,
+              100
+            ],
+            [
+              189,
+              338,
+              688,
+              172,
+              406,
+              332,
+              47
+            ],
+            [
+              87,
+              259,
+              111,
+              515,
+              630,
+              630,
+              17
+            ],
+            [
+              47,
+              163,
+              98,
+              159,
+              1679,
+              427,
+              35
+            ],
+            [
+              2,
+              12,
+              11,
+              88,
+              176,
+              2547,
+              0
+            ],
+            [
+              2,
+              2,
+              0,
+              2,
+              0,
+              4,
+              3486
+            ]
+          ],
+          "total": 18291
+        }
+      },
+      "oof_adjacent_errors": {
+        "total_samples": 18291,
+        "total_errors": 6853,
+        "error_rate": 0.374665,
+        "adjacent_errors": 3426,
+        "non_adjacent_errors": 3427,
+        "adjacent_share_of_errors_pct": 49.99,
+        "top_confused_pairs": [
+          {
+            "true_class": "Normal_Weight",
+            "predicted_class": "Insufficient_Weight",
+            "count": 693,
+            "share_of_errors_pct": 10.11,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Overweight_Level_II",
+            "predicted_class": "Obesity_Type_I",
+            "count": 630,
+            "share_of_errors_pct": 9.19,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Overweight_Level_II",
+            "predicted_class": "Obesity_Type_II",
+            "count": 630,
+            "share_of_errors_pct": 9.19,
+            "ordinal_distance": 2,
+            "is_adjacent": false
+          },
+          {
+            "true_class": "Insufficient_Weight",
+            "predicted_class": "Normal_Weight",
+            "count": 457,
+            "share_of_errors_pct": 6.67,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Obesity_Type_I",
+            "predicted_class": "Obesity_Type_II",
+            "count": 427,
+            "share_of_errors_pct": 6.23,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Overweight_Level_I",
+            "predicted_class": "Obesity_Type_I",
+            "count": 406,
+            "share_of_errors_pct": 5.92,
+            "ordinal_distance": 2,
+            "is_adjacent": false
+          },
+          {
+            "true_class": "Overweight_Level_I",
+            "predicted_class": "Normal_Weight",
+            "count": 338,
+            "share_of_errors_pct": 4.93,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Overweight_Level_I",
+            "predicted_class": "Obesity_Type_II",
+            "count": 332,
+            "share_of_errors_pct": 4.84,
+            "ordinal_distance": 3,
+            "is_adjacent": false
+          }
+        ]
+      },
+      "oof_by_source": {
+        "competition_s4e2": {
+          "n_samples": 16599,
+          "accuracy": 0.627327,
+          "macro_f1": 0.573619,
+          "weighted_f1": 0.604672,
+          "balanced_accuracy": 0.589813,
+          "missing_support_labels": [],
+          "per_class": {
+            "Insufficient_Weight": {
+              "precision": 0.582589,
+              "recall": 0.648286,
+              "f1": 0.613684,
+              "support": 2013
+            },
+            "Normal_Weight": {
+              "precision": 0.464908,
+              "recall": 0.400568,
+              "f1": 0.430347,
+              "support": 2464
+            },
+            "Overweight_Level_I": {
+              "precision": 0.544796,
+              "recall": 0.31095,
+              "f1": 0.395922,
+              "support": 1936
+            },
+            "Overweight_Level_II": {
+              "precision": 0.454274,
+              "recall": 0.225012,
+              "f1": 0.300955,
+              "support": 2031
+            },
+            "Obesity_Type_I": {
+              "precision": 0.515162,
+              "recall": 0.647815,
+              "f1": 0.573923,
+              "support": 2334
+            },
+            "Obesity_Type_II": {
+              "precision": 0.619973,
+              "recall": 0.898842,
+              "f1": 0.733806,
+              "support": 2590
+            },
+            "Obesity_Type_III": {
+              "precision": 0.937991,
+              "recall": 0.997214,
+              "f1": 0.966697,
+              "support": 3231
+            }
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Insufficient_Weight",
+              "Normal_Weight",
+              "Overweight_Level_I",
+              "Overweight_Level_II",
+              "Obesity_Type_I",
+              "Obesity_Type_II",
+              "Obesity_Type_III"
+            ],
+            "matrix": [
+              [
+                1305,
+                421,
+                69,
+                21,
+                123,
+                57,
+                17
+              ],
+              [
+                633,
+                987,
+                229,
+                153,
+                209,
+                153,
+                100
+              ],
+              [
+                177,
+                320,
+                602,
+                156,
+                361,
+                273,
+                47
+              ],
+              [
+                81,
+                247,
+                103,
+                457,
+                563,
+                564,
+                16
+              ],
+              [
+                40,
+                136,
+                92,
+                145,
+                1512,
+                376,
+                33
+              ],
+              [
+                2,
+                10,
+                10,
+                73,
+                167,
+                2328,
+                0
+              ],
+              [
+                2,
+                2,
+                0,
+                1,
+                0,
+                4,
+                3222
+              ]
+            ],
+            "total": 16599
+          }
+        },
+        "original_uci": {
+          "n_samples": 1692,
+          "accuracy": 0.605792,
+          "macro_f1": 0.579571,
+          "weighted_f1": 0.58925,
+          "balanced_accuracy": 0.593149,
+          "missing_support_labels": [],
+          "per_class": {
+            "Insufficient_Weight": {
+              "precision": 0.632035,
+              "recall": 0.657658,
+              "f1": 0.644592,
+              "support": 222
+            },
+            "Normal_Weight": {
+              "precision": 0.472222,
+              "recall": 0.367965,
+              "f1": 0.413625,
+              "support": 231
+            },
+            "Overweight_Level_I": {
+              "precision": 0.597222,
+              "recall": 0.364407,
+              "f1": 0.452632,
+              "support": 236
+            },
+            "Overweight_Level_II": {
+              "precision": 0.439394,
+              "recall": 0.266055,
+              "f1": 0.331429,
+              "support": 218
+            },
+            "Obesity_Type_I": {
+              "precision": 0.513846,
+              "recall": 0.609489,
+              "f1": 0.557596,
+              "support": 274
+            },
+            "Obesity_Type_II": {
+              "precision": 0.530266,
+              "recall": 0.890244,
+              "f1": 0.664643,
+              "support": 246
+            },
+            "Obesity_Type_III": {
+              "precision": 0.988764,
+              "recall": 0.996226,
+              "f1": 0.992481,
+              "support": 265
+            }
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Insufficient_Weight",
+              "Normal_Weight",
+              "Overweight_Level_I",
+              "Overweight_Level_II",
+              "Obesity_Type_I",
+              "Obesity_Type_II",
+              "Obesity_Type_III"
+            ],
+            "matrix": [
+              [
+                146,
+                36,
+                13,
+                1,
+                18,
+                8,
+                0
+              ],
+              [
+                60,
+                85,
+                30,
+                27,
+                19,
+                10,
+                0
+              ],
+              [
+                12,
+                18,
+                86,
+                16,
+                45,
+                59,
+                0
+              ],
+              [
+                6,
+                12,
+                8,
+                58,
+                67,
+                66,
+                1
+              ],
+              [
+                7,
+                27,
+                6,
+                14,
+                167,
+                51,
+                2
+              ],
+              [
+                0,
+                2,
+                1,
+                15,
+                9,
+                219,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                264
+              ]
+            ],
+            "total": 1692
+          }
+        }
+      }
+    },
+    {
+      "model_name": "tuned_xgboost",
+      "feature_set": "without_weight_height",
+      "feature_description": "14 lifestyle and demographic features with Weight, Height, and BMI removed.",
+      "includes_weight_height": false,
+      "includes_derived_bmi": false,
+      "evaluation_scope": "dev_nested_grouped_cv_only_locked_test_sealed",
+      "tuning_budget": {
+        "candidate_count": 6,
+        "inner_grouped_folds": 3,
+        "inner_fits_per_outer_fold": 18,
+        "total_fits_across_outer_cv": 190,
+        "candidates": [
+          {
+            "max_depth": 4,
+            "learning_rate": 0.08,
+            "min_child_weight": 1,
+            "n_estimators": 150
+          },
+          {
+            "max_depth": 4,
+            "learning_rate": 0.12,
+            "min_child_weight": 5,
+            "n_estimators": 150
+          },
+          {
+            "max_depth": 5,
+            "learning_rate": 0.08,
+            "min_child_weight": 1,
+            "n_estimators": 150
+          },
+          {
+            "max_depth": 5,
+            "learning_rate": 0.12,
+            "min_child_weight": 3,
+            "n_estimators": 150
+          },
+          {
+            "max_depth": 6,
+            "learning_rate": 0.06,
+            "min_child_weight": 1,
+            "n_estimators": 180
+          },
+          {
+            "max_depth": 6,
+            "learning_rate": 0.1,
+            "min_child_weight": 5,
+            "n_estimators": 150
+          }
+        ],
+        "outer_fold_selected_param_counts": {
+          "d=6,lr=0.1,mcw=5,n=150": 7,
+          "d=5,lr=0.12,mcw=3,n=150": 3
+        }
+      },
+      "n_folds": 10,
+      "cv_fold_summary": {
+        "accuracy": {
+          "mean": 0.767536,
+          "std": 0.007275,
+          "se": 0.002301,
+          "min": 0.756151,
+          "max": 0.776927
+        },
+        "macro_f1": {
+          "mean": 0.743739,
+          "std": 0.008091,
+          "se": 0.002558,
+          "min": 0.731548,
+          "max": 0.75394
+        },
+        "weighted_f1": {
+          "mean": 0.764092,
+          "std": 0.007595,
+          "se": 0.002402,
+          "min": 0.752768,
+          "max": 0.773833
+        },
+        "balanced_accuracy": {
+          "mean": 0.743824,
+          "std": 0.008065,
+          "se": 0.00255,
+          "min": 0.731601,
+          "max": 0.754169
+        }
+      },
+      "fold_results": [
+        {
+          "fold": 0,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 6,
+            "learning_rate": 0.1,
+            "min_child_weight": 5,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.775834,
+          "macro_f1": 0.753597,
+          "weighted_f1": 0.773833,
+          "balanced_accuracy": 0.752798,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 1,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 6,
+            "learning_rate": 0.1,
+            "min_child_weight": 5,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.775834,
+          "macro_f1": 0.753366,
+          "weighted_f1": 0.773038,
+          "balanced_accuracy": 0.753833,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 2,
+          "train_rows": 16461,
+          "val_rows": 1830,
+          "selected_inner_params": {
+            "max_depth": 5,
+            "learning_rate": 0.12,
+            "min_child_weight": 3,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.760656,
+          "macro_f1": 0.734651,
+          "weighted_f1": 0.75687,
+          "balanced_accuracy": 0.734628,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 3,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 6,
+            "learning_rate": 0.1,
+            "min_child_weight": 5,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.760525,
+          "macro_f1": 0.737743,
+          "weighted_f1": 0.756855,
+          "balanced_accuracy": 0.738064,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 4,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 6,
+            "learning_rate": 0.1,
+            "min_child_weight": 5,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.776927,
+          "macro_f1": 0.75394,
+          "weighted_f1": 0.773355,
+          "balanced_accuracy": 0.754169,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 5,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 6,
+            "learning_rate": 0.1,
+            "min_child_weight": 5,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.763805,
+          "macro_f1": 0.739308,
+          "weighted_f1": 0.75981,
+          "balanced_accuracy": 0.739114,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 6,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 6,
+            "learning_rate": 0.1,
+            "min_child_weight": 5,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.756151,
+          "macro_f1": 0.731548,
+          "weighted_f1": 0.752768,
+          "balanced_accuracy": 0.731601,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 7,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 6,
+            "learning_rate": 0.1,
+            "min_child_weight": 5,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.770366,
+          "macro_f1": 0.746057,
+          "weighted_f1": 0.766646,
+          "balanced_accuracy": 0.745815,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 8,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 5,
+            "learning_rate": 0.12,
+            "min_child_weight": 3,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.766539,
+          "macro_f1": 0.742367,
+          "weighted_f1": 0.763295,
+          "balanced_accuracy": 0.742651,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 9,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 5,
+            "learning_rate": 0.12,
+            "min_child_weight": 3,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.768726,
+          "macro_f1": 0.744811,
+          "weighted_f1": 0.764451,
+          "balanced_accuracy": 0.745565,
+          "missing_support_labels": []
+        }
+      ],
+      "oof_combined": {
+        "n_samples": 18291,
+        "accuracy": 0.767536,
+        "macro_f1": 0.743758,
+        "weighted_f1": 0.764097,
+        "balanced_accuracy": 0.743828,
+        "missing_support_labels": [],
+        "per_class": {
+          "Insufficient_Weight": {
+            "precision": 0.806302,
+            "recall": 0.778523,
+            "f1": 0.792169,
+            "support": 2235
+          },
+          "Normal_Weight": {
+            "precision": 0.61715,
+            "recall": 0.758442,
+            "f1": 0.680539,
+            "support": 2695
+          },
+          "Overweight_Level_I": {
+            "precision": 0.634289,
+            "recall": 0.499079,
+            "f1": 0.558619,
+            "support": 2172
+          },
+          "Overweight_Level_II": {
+            "precision": 0.629938,
+            "recall": 0.538906,
+            "f1": 0.580877,
+            "support": 2249
+          },
+          "Obesity_Type_I": {
+            "precision": 0.697255,
+            "recall": 0.71089,
+            "f1": 0.704006,
+            "support": 2608
+          },
+          "Obesity_Type_II": {
+            "precision": 0.870315,
+            "recall": 0.925247,
+            "f1": 0.896941,
+            "support": 2836
+          },
+          "Obesity_Type_III": {
+            "precision": 0.990609,
+            "recall": 0.995709,
+            "f1": 0.993153,
+            "support": 3496
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Insufficient_Weight",
+            "Normal_Weight",
+            "Overweight_Level_I",
+            "Overweight_Level_II",
+            "Obesity_Type_I",
+            "Obesity_Type_II",
+            "Obesity_Type_III"
+          ],
+          "matrix": [
+            [
+              1740,
+              330,
+              68,
+              29,
+              56,
+              7,
+              5
+            ],
+            [
+              209,
+              2044,
+              186,
+              146,
+              90,
+              20,
+              0
+            ],
+            [
+              99,
+              439,
+              1084,
+              220,
+              269,
+              52,
+              9
+            ],
+            [
+              59,
+              291,
+              188,
+              1212,
+              322,
+              171,
+              6
+            ],
+            [
+              48,
+              173,
+              163,
+              218,
+              1854,
+              139,
+              13
+            ],
+            [
+              0,
+              28,
+              18,
+              99,
+              67,
+              2624,
+              0
+            ],
+            [
+              3,
+              7,
+              2,
+              0,
+              1,
+              2,
+              3481
+            ]
+          ],
+          "total": 18291
+        }
+      },
+      "oof_adjacent_errors": {
+        "total_samples": 18291,
+        "total_errors": 4252,
+        "error_rate": 0.232464,
+        "adjacent_errors": 2320,
+        "non_adjacent_errors": 1932,
+        "adjacent_share_of_errors_pct": 54.56,
+        "top_confused_pairs": [
+          {
+            "true_class": "Overweight_Level_I",
+            "predicted_class": "Normal_Weight",
+            "count": 439,
+            "share_of_errors_pct": 10.32,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Insufficient_Weight",
+            "predicted_class": "Normal_Weight",
+            "count": 330,
+            "share_of_errors_pct": 7.76,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Overweight_Level_II",
+            "predicted_class": "Obesity_Type_I",
+            "count": 322,
+            "share_of_errors_pct": 7.57,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Overweight_Level_II",
+            "predicted_class": "Normal_Weight",
+            "count": 291,
+            "share_of_errors_pct": 6.84,
+            "ordinal_distance": 2,
+            "is_adjacent": false
+          },
+          {
+            "true_class": "Overweight_Level_I",
+            "predicted_class": "Obesity_Type_I",
+            "count": 269,
+            "share_of_errors_pct": 6.33,
+            "ordinal_distance": 2,
+            "is_adjacent": false
+          },
+          {
+            "true_class": "Overweight_Level_I",
+            "predicted_class": "Overweight_Level_II",
+            "count": 220,
+            "share_of_errors_pct": 5.17,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Obesity_Type_I",
+            "predicted_class": "Overweight_Level_II",
+            "count": 218,
+            "share_of_errors_pct": 5.13,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Normal_Weight",
+            "predicted_class": "Insufficient_Weight",
+            "count": 209,
+            "share_of_errors_pct": 4.92,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          }
+        ]
+      },
+      "oof_by_source": {
+        "competition_s4e2": {
+          "n_samples": 16599,
+          "accuracy": 0.762938,
+          "macro_f1": 0.736271,
+          "weighted_f1": 0.759179,
+          "balanced_accuracy": 0.736232,
+          "missing_support_labels": [],
+          "per_class": {
+            "Insufficient_Weight": {
+              "precision": 0.800312,
+              "recall": 0.764531,
+              "f1": 0.782012,
+              "support": 2013
+            },
+            "Normal_Weight": {
+              "precision": 0.610896,
+              "recall": 0.769075,
+              "f1": 0.68092,
+              "support": 2464
+            },
+            "Overweight_Level_I": {
+              "precision": 0.616054,
+              "recall": 0.475723,
+              "f1": 0.53687,
+              "support": 1936
+            },
+            "Overweight_Level_II": {
+              "precision": 0.619603,
+              "recall": 0.522895,
+              "f1": 0.567156,
+              "support": 2031
+            },
+            "Obesity_Type_I": {
+              "precision": 0.686536,
+              "recall": 0.705656,
+              "f1": 0.695965,
+              "support": 2334
+            },
+            "Obesity_Type_II": {
+              "precision": 0.877393,
+              "recall": 0.920077,
+              "f1": 0.898228,
+              "support": 2590
+            },
+            "Obesity_Type_III": {
+              "precision": 0.989846,
+              "recall": 0.995667,
+              "f1": 0.992748,
+              "support": 3231
+            }
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Insufficient_Weight",
+              "Normal_Weight",
+              "Overweight_Level_I",
+              "Overweight_Level_II",
+              "Obesity_Type_I",
+              "Obesity_Type_II",
+              "Obesity_Type_III"
+            ],
+            "matrix": [
+              [
+                1539,
+                315,
+                65,
+                29,
+                53,
+                7,
+                5
+              ],
+              [
+                186,
+                1895,
+                158,
+                120,
+                87,
+                18,
+                0
+              ],
+              [
+                92,
+                422,
+                921,
+                204,
+                244,
+                44,
+                9
+              ],
+              [
+                58,
+                275,
+                180,
+                1062,
+                300,
+                150,
+                6
+              ],
+              [
+                45,
+                161,
+                152,
+                204,
+                1647,
+                112,
+                13
+              ],
+              [
+                0,
+                27,
+                18,
+                95,
+                67,
+                2383,
+                0
+              ],
+              [
+                3,
+                7,
+                1,
+                0,
+                1,
+                2,
+                3217
+              ]
+            ],
+            "total": 16599
+          }
+        },
+        "original_uci": {
+          "n_samples": 1692,
+          "accuracy": 0.812648,
+          "macro_f1": 0.805509,
+          "weighted_f1": 0.80948,
+          "balanced_accuracy": 0.808651,
+          "missing_support_labels": [],
+          "per_class": {
+            "Insufficient_Weight": {
+              "precision": 0.855319,
+              "recall": 0.905405,
+              "f1": 0.87965,
+              "support": 222
+            },
+            "Normal_Weight": {
+              "precision": 0.709524,
+              "recall": 0.645022,
+              "f1": 0.675737,
+              "support": 231
+            },
+            "Overweight_Level_I": {
+              "precision": 0.761682,
+              "recall": 0.690678,
+              "f1": 0.724444,
+              "support": 236
+            },
+            "Overweight_Level_II": {
+              "precision": 0.714286,
+              "recall": 0.688073,
+              "f1": 0.700935,
+              "support": 218
+            },
+            "Obesity_Type_I": {
+              "precision": 0.796154,
+              "recall": 0.755474,
+              "f1": 0.775281,
+              "support": 274
+            },
+            "Obesity_Type_II": {
+              "precision": 0.80602,
+              "recall": 0.979675,
+              "f1": 0.884404,
+              "support": 246
+            },
+            "Obesity_Type_III": {
+              "precision": 1.0,
+              "recall": 0.996226,
+              "f1": 0.99811,
+              "support": 265
+            }
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Insufficient_Weight",
+              "Normal_Weight",
+              "Overweight_Level_I",
+              "Overweight_Level_II",
+              "Obesity_Type_I",
+              "Obesity_Type_II",
+              "Obesity_Type_III"
+            ],
+            "matrix": [
+              [
+                201,
+                15,
+                3,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                23,
+                149,
+                28,
+                26,
+                3,
+                2,
+                0
+              ],
+              [
+                7,
+                17,
+                163,
+                16,
+                25,
+                8,
+                0
+              ],
+              [
+                1,
+                16,
+                8,
+                150,
+                22,
+                21,
+                0
+              ],
+              [
+                3,
+                12,
+                11,
+                14,
+                207,
+                27,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                4,
+                0,
+                241,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                264
+              ]
+            ],
+            "total": 1692
+          }
+        }
+      }
+    },
+    {
+      "model_name": "multinomial_logistic_regression",
+      "feature_set": "measurements_only",
+      "feature_description": "Body measurements only (Height, Weight, and derived BMI = Weight / Height^2).",
+      "includes_weight_height": true,
+      "includes_derived_bmi": true,
+      "evaluation_scope": "dev_grouped_cv_only_locked_test_sealed",
+      "n_folds": 10,
+      "cv_fold_summary": {
+        "accuracy": {
+          "mean": 0.81778,
+          "std": 0.006964,
+          "se": 0.002202,
+          "min": 0.806557,
+          "max": 0.827228
+        },
+        "macro_f1": {
+          "mean": 0.807117,
+          "std": 0.007289,
+          "se": 0.002305,
+          "min": 0.794715,
+          "max": 0.817515
+        },
+        "weighted_f1": {
+          "mean": 0.817378,
+          "std": 0.007113,
+          "se": 0.002249,
+          "min": 0.805517,
+          "max": 0.827301
+        },
+        "balanced_accuracy": {
+          "mean": 0.808257,
+          "std": 0.007329,
+          "se": 0.002318,
+          "min": 0.795763,
+          "max": 0.81851
+        }
+      },
+      "fold_results": [
+        {
+          "fold": 0,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.821214,
+          "macro_f1": 0.810398,
+          "weighted_f1": 0.821474,
+          "balanced_accuracy": 0.811698,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 1,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.822307,
+          "macro_f1": 0.811415,
+          "weighted_f1": 0.822044,
+          "balanced_accuracy": 0.812272,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 2,
+          "train_rows": 16461,
+          "val_rows": 1830,
+          "unseen_val_categories": {},
+          "accuracy": 0.806557,
+          "macro_f1": 0.794715,
+          "weighted_f1": 0.805517,
+          "balanced_accuracy": 0.795763,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 3,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.81848,
+          "macro_f1": 0.809104,
+          "weighted_f1": 0.817714,
+          "balanced_accuracy": 0.810516,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 4,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.8152,
+          "macro_f1": 0.805917,
+          "weighted_f1": 0.815326,
+          "balanced_accuracy": 0.806933,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 5,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.826681,
+          "macro_f1": 0.815455,
+          "weighted_f1": 0.825809,
+          "balanced_accuracy": 0.816954,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 6,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.812466,
+          "macro_f1": 0.800922,
+          "weighted_f1": 0.811526,
+          "balanced_accuracy": 0.801993,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 7,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.809185,
+          "macro_f1": 0.798532,
+          "weighted_f1": 0.809148,
+          "balanced_accuracy": 0.799738,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 8,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.81848,
+          "macro_f1": 0.807199,
+          "weighted_f1": 0.817921,
+          "balanced_accuracy": 0.808193,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 9,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "unseen_val_categories": {},
+          "accuracy": 0.827228,
+          "macro_f1": 0.817515,
+          "weighted_f1": 0.827301,
+          "balanced_accuracy": 0.81851,
+          "missing_support_labels": []
+        }
+      ],
+      "oof_combined": {
+        "n_samples": 18291,
+        "accuracy": 0.817779,
+        "macro_f1": 0.807183,
+        "weighted_f1": 0.817432,
+        "balanced_accuracy": 0.808261,
+        "missing_support_labels": [],
+        "per_class": {
+          "Insufficient_Weight": {
+            "precision": 0.880972,
+            "recall": 0.940492,
+            "f1": 0.90976,
+            "support": 2235
+          },
+          "Normal_Weight": {
+            "precision": 0.8544,
+            "recall": 0.792579,
+            "f1": 0.822329,
+            "support": 2695
+          },
+          "Overweight_Level_I": {
+            "precision": 0.667258,
+            "recall": 0.692449,
+            "f1": 0.67962,
+            "support": 2172
+          },
+          "Overweight_Level_II": {
+            "precision": 0.690337,
+            "recall": 0.68297,
+            "f1": 0.686634,
+            "support": 2249
+          },
+          "Obesity_Type_I": {
+            "precision": 0.775862,
+            "recall": 0.759202,
+            "f1": 0.767442,
+            "support": 2608
+          },
+          "Obesity_Type_II": {
+            "precision": 0.84591,
+            "recall": 0.84591,
+            "f1": 0.84591,
+            "support": 2836
+          },
+          "Obesity_Type_III": {
+            "precision": 0.933013,
+            "recall": 0.944222,
+            "f1": 0.938584,
+            "support": 3496
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Insufficient_Weight",
+            "Normal_Weight",
+            "Overweight_Level_I",
+            "Overweight_Level_II",
+            "Obesity_Type_I",
+            "Obesity_Type_II",
+            "Obesity_Type_III"
+          ],
+          "matrix": [
+            [
+              2102,
+              124,
+              7,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              270,
+              2136,
+              267,
+              19,
+              3,
+              0,
+              0
+            ],
+            [
+              11,
+              207,
+              1504,
+              407,
+              43,
+              0,
+              0
+            ],
+            [
+              0,
+              30,
+              431,
+              1536,
+              248,
+              3,
+              1
+            ],
+            [
+              2,
+              3,
+              43,
+              246,
+              1980,
+              274,
+              60
+            ],
+            [
+              0,
+              0,
+              1,
+              16,
+              244,
+              2399,
+              176
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              34,
+              159,
+              3301
+            ]
+          ],
+          "total": 18291
+        }
+      },
+      "oof_adjacent_errors": {
+        "total_samples": 18291,
+        "total_errors": 3333,
+        "error_rate": 0.182221,
+        "adjacent_errors": 3053,
+        "non_adjacent_errors": 280,
+        "adjacent_share_of_errors_pct": 91.6,
+        "top_confused_pairs": [
+          {
+            "true_class": "Overweight_Level_II",
+            "predicted_class": "Overweight_Level_I",
+            "count": 431,
+            "share_of_errors_pct": 12.93,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Overweight_Level_I",
+            "predicted_class": "Overweight_Level_II",
+            "count": 407,
+            "share_of_errors_pct": 12.21,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Obesity_Type_I",
+            "predicted_class": "Obesity_Type_II",
+            "count": 274,
+            "share_of_errors_pct": 8.22,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Normal_Weight",
+            "predicted_class": "Insufficient_Weight",
+            "count": 270,
+            "share_of_errors_pct": 8.1,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Normal_Weight",
+            "predicted_class": "Overweight_Level_I",
+            "count": 267,
+            "share_of_errors_pct": 8.01,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Overweight_Level_II",
+            "predicted_class": "Obesity_Type_I",
+            "count": 248,
+            "share_of_errors_pct": 7.44,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Obesity_Type_I",
+            "predicted_class": "Overweight_Level_II",
+            "count": 246,
+            "share_of_errors_pct": 7.38,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Obesity_Type_II",
+            "predicted_class": "Obesity_Type_I",
+            "count": 244,
+            "share_of_errors_pct": 7.32,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          }
+        ]
+      },
+      "oof_by_source": {
+        "competition_s4e2": {
+          "n_samples": 16599,
+          "accuracy": 0.810772,
+          "macro_f1": 0.798414,
+          "weighted_f1": 0.810423,
+          "balanced_accuracy": 0.799545,
+          "missing_support_labels": [],
+          "per_class": {
+            "Insufficient_Weight": {
+              "precision": 0.875233,
+              "recall": 0.933929,
+              "f1": 0.903629,
+              "support": 2013
+            },
+            "Normal_Weight": {
+              "precision": 0.844483,
+              "recall": 0.788961,
+              "f1": 0.815778,
+              "support": 2464
+            },
+            "Overweight_Level_I": {
+              "precision": 0.652,
+              "recall": 0.673554,
+              "f1": 0.662602,
+              "support": 1936
+            },
+            "Overweight_Level_II": {
+              "precision": 0.673794,
+              "recall": 0.667159,
+              "f1": 0.67046,
+              "support": 2031
+            },
+            "Obesity_Type_I": {
+              "precision": 0.759178,
+              "recall": 0.744216,
+              "f1": 0.751623,
+              "support": 2334
+            },
+            "Obesity_Type_II": {
+              "precision": 0.846273,
+              "recall": 0.845946,
+              "f1": 0.846109,
+              "support": 2590
+            },
+            "Obesity_Type_III": {
+              "precision": 0.934376,
+              "recall": 0.943052,
+              "f1": 0.938694,
+              "support": 3231
+            }
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Insufficient_Weight",
+              "Normal_Weight",
+              "Overweight_Level_I",
+              "Overweight_Level_II",
+              "Obesity_Type_I",
+              "Obesity_Type_II",
+              "Obesity_Type_III"
+            ],
+            "matrix": [
+              [
+                1880,
+                124,
+                7,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                254,
+                1944,
+                244,
+                19,
+                3,
+                0,
+                0
+              ],
+              [
+                11,
+                201,
+                1304,
+                377,
+                43,
+                0,
+                0
+              ],
+              [
+                0,
+                30,
+                400,
+                1355,
+                242,
+                3,
+                1
+              ],
+              [
+                2,
+                3,
+                43,
+                243,
+                1737,
+                246,
+                60
+              ],
+              [
+                0,
+                0,
+                1,
+                16,
+                229,
+                2191,
+                153
+              ],
+              [
+                1,
+                0,
+                1,
+                0,
+                34,
+                148,
+                3047
+              ]
+            ],
+            "total": 16599
+          }
+        },
+        "original_uci": {
+          "n_samples": 1692,
+          "accuracy": 0.886525,
+          "macro_f1": 0.885577,
+          "weighted_f1": 0.886435,
+          "balanced_accuracy": 0.885683,
+          "missing_support_labels": [],
+          "per_class": {
+            "Insufficient_Weight": {
+              "precision": 0.932773,
+              "recall": 1.0,
+              "f1": 0.965217,
+              "support": 222
+            },
+            "Normal_Weight": {
+              "precision": 0.969697,
+              "recall": 0.831169,
+              "f1": 0.895105,
+              "support": 231
+            },
+            "Overweight_Level_I": {
+              "precision": 0.787402,
+              "recall": 0.847458,
+              "f1": 0.816327,
+              "support": 236
+            },
+            "Overweight_Level_II": {
+              "precision": 0.845794,
+              "recall": 0.830275,
+              "f1": 0.837963,
+              "support": 218
+            },
+            "Obesity_Type_I": {
+              "precision": 0.920455,
+              "recall": 0.886861,
+              "f1": 0.903346,
+              "support": 274
+            },
+            "Obesity_Type_II": {
+              "precision": 0.842105,
+              "recall": 0.845528,
+              "f1": 0.843813,
+              "support": 246
+            },
+            "Obesity_Type_III": {
+              "precision": 0.916968,
+              "recall": 0.958491,
+              "f1": 0.937269,
+              "support": 265
+            }
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Insufficient_Weight",
+              "Normal_Weight",
+              "Overweight_Level_I",
+              "Overweight_Level_II",
+              "Obesity_Type_I",
+              "Obesity_Type_II",
+              "Obesity_Type_III"
+            ],
+            "matrix": [
+              [
+                222,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                16,
+                192,
+                23,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                6,
+                200,
+                30,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                31,
+                181,
+                6,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                3,
+                243,
+                28,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                15,
+                208,
+                23
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                11,
+                254
+              ]
+            ],
+            "total": 1692
+          }
+        }
+      }
+    },
+    {
+      "model_name": "tuned_xgboost",
+      "feature_set": "measurements_only",
+      "feature_description": "Body measurements only (Height, Weight, and derived BMI = Weight / Height^2).",
+      "includes_weight_height": true,
+      "includes_derived_bmi": true,
+      "evaluation_scope": "dev_nested_grouped_cv_only_locked_test_sealed",
+      "tuning_budget": {
+        "candidate_count": 6,
+        "inner_grouped_folds": 3,
+        "inner_fits_per_outer_fold": 18,
+        "total_fits_across_outer_cv": 190,
+        "candidates": [
+          {
+            "max_depth": 4,
+            "learning_rate": 0.08,
+            "min_child_weight": 1,
+            "n_estimators": 150
+          },
+          {
+            "max_depth": 4,
+            "learning_rate": 0.12,
+            "min_child_weight": 5,
+            "n_estimators": 150
+          },
+          {
+            "max_depth": 5,
+            "learning_rate": 0.08,
+            "min_child_weight": 1,
+            "n_estimators": 150
+          },
+          {
+            "max_depth": 5,
+            "learning_rate": 0.12,
+            "min_child_weight": 3,
+            "n_estimators": 150
+          },
+          {
+            "max_depth": 6,
+            "learning_rate": 0.06,
+            "min_child_weight": 1,
+            "n_estimators": 180
+          },
+          {
+            "max_depth": 6,
+            "learning_rate": 0.1,
+            "min_child_weight": 5,
+            "n_estimators": 150
+          }
+        ],
+        "outer_fold_selected_param_counts": {
+          "d=6,lr=0.06,mcw=1,n=180": 3,
+          "d=5,lr=0.12,mcw=3,n=150": 6,
+          "d=5,lr=0.08,mcw=1,n=150": 1
+        }
+      },
+      "n_folds": 10,
+      "cv_fold_summary": {
+        "accuracy": {
+          "mean": 0.873108,
+          "std": 0.009401,
+          "se": 0.002973,
+          "min": 0.856206,
+          "max": 0.888464
+        },
+        "macro_f1": {
+          "mean": 0.863525,
+          "std": 0.01003,
+          "se": 0.003172,
+          "min": 0.846357,
+          "max": 0.8803
+        },
+        "weighted_f1": {
+          "mean": 0.872568,
+          "std": 0.009452,
+          "se": 0.002989,
+          "min": 0.855678,
+          "max": 0.888235
+        },
+        "balanced_accuracy": {
+          "mean": 0.863071,
+          "std": 0.009967,
+          "se": 0.003152,
+          "min": 0.84583,
+          "max": 0.879862
+        }
+      },
+      "fold_results": [
+        {
+          "fold": 0,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 6,
+            "learning_rate": 0.06,
+            "min_child_weight": 1,
+            "n_estimators": 180
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.888464,
+          "macro_f1": 0.8803,
+          "weighted_f1": 0.888235,
+          "balanced_accuracy": 0.879862,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 1,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 5,
+            "learning_rate": 0.12,
+            "min_child_weight": 3,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.856206,
+          "macro_f1": 0.846357,
+          "weighted_f1": 0.855678,
+          "balanced_accuracy": 0.84583,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 2,
+          "train_rows": 16461,
+          "val_rows": 1830,
+          "selected_inner_params": {
+            "max_depth": 5,
+            "learning_rate": 0.12,
+            "min_child_weight": 3,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.864481,
+          "macro_f1": 0.853551,
+          "weighted_f1": 0.863912,
+          "balanced_accuracy": 0.852996,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 3,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 5,
+            "learning_rate": 0.08,
+            "min_child_weight": 1,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.873701,
+          "macro_f1": 0.865428,
+          "weighted_f1": 0.872955,
+          "balanced_accuracy": 0.864356,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 4,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 6,
+            "learning_rate": 0.06,
+            "min_child_weight": 1,
+            "n_estimators": 180
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.870968,
+          "macro_f1": 0.862351,
+          "weighted_f1": 0.870638,
+          "balanced_accuracy": 0.862029,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 5,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 5,
+            "learning_rate": 0.12,
+            "min_child_weight": 3,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.881903,
+          "macro_f1": 0.872421,
+          "weighted_f1": 0.881312,
+          "balanced_accuracy": 0.871636,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 6,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 5,
+            "learning_rate": 0.12,
+            "min_child_weight": 3,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.868234,
+          "macro_f1": 0.857424,
+          "weighted_f1": 0.867534,
+          "balanced_accuracy": 0.85726,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 7,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 5,
+            "learning_rate": 0.12,
+            "min_child_weight": 3,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.869328,
+          "macro_f1": 0.858433,
+          "weighted_f1": 0.868778,
+          "balanced_accuracy": 0.858642,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 8,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 6,
+            "learning_rate": 0.06,
+            "min_child_weight": 1,
+            "n_estimators": 180
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.881356,
+          "macro_f1": 0.871868,
+          "weighted_f1": 0.880791,
+          "balanced_accuracy": 0.871542,
+          "missing_support_labels": []
+        },
+        {
+          "fold": 9,
+          "train_rows": 16462,
+          "val_rows": 1829,
+          "selected_inner_params": {
+            "max_depth": 5,
+            "learning_rate": 0.12,
+            "min_child_weight": 3,
+            "n_estimators": 150
+          },
+          "unseen_val_categories": {},
+          "accuracy": 0.876435,
+          "macro_f1": 0.867121,
+          "weighted_f1": 0.87585,
+          "balanced_accuracy": 0.866561,
+          "missing_support_labels": []
+        }
+      ],
+      "oof_combined": {
+        "n_samples": 18291,
+        "accuracy": 0.873107,
+        "macro_f1": 0.863532,
+        "weighted_f1": 0.872566,
+        "balanced_accuracy": 0.863081,
+        "missing_support_labels": [],
+        "per_class": {
+          "Insufficient_Weight": {
+            "precision": 0.931329,
+            "recall": 0.928412,
+            "f1": 0.929868,
+            "support": 2235
+          },
+          "Normal_Weight": {
+            "precision": 0.84181,
+            "recall": 0.890538,
+            "f1": 0.865489,
+            "support": 2695
+          },
+          "Overweight_Level_I": {
+            "precision": 0.782026,
+            "recall": 0.725138,
+            "f1": 0.752508,
+            "support": 2172
+          },
+          "Overweight_Level_II": {
+            "precision": 0.756427,
+            "recall": 0.771899,
+            "f1": 0.764085,
+            "support": 2249
+          },
+          "Obesity_Type_I": {
+            "precision": 0.855388,
+            "recall": 0.827837,
+            "f1": 0.841387,
+            "support": 2608
+          },
+          "Obesity_Type_II": {
+            "precision": 0.925442,
+            "recall": 0.923484,
+            "f1": 0.924462,
+            "support": 2836
+          },
+          "Obesity_Type_III": {
+            "precision": 0.959707,
+            "recall": 0.974256,
+            "f1": 0.966927,
+            "support": 3496
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Insufficient_Weight",
+            "Normal_Weight",
+            "Overweight_Level_I",
+            "Overweight_Level_II",
+            "Obesity_Type_I",
+            "Obesity_Type_II",
+            "Obesity_Type_III"
+          ],
+          "matrix": [
+            [
+              2075,
+              150,
+              7,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              140,
+              2400,
+              124,
+              28,
+              3,
+              0,
+              0
+            ],
+            [
+              10,
+              259,
+              1575,
+              286,
+              42,
+              0,
+              0
+            ],
+            [
+              0,
+              40,
+              264,
+              1736,
+              196,
+              13,
+              0
+            ],
+            [
+              2,
+              2,
+              43,
+              231,
+              2159,
+              125,
+              46
+            ],
+            [
+              0,
+              0,
+              1,
+              12,
+              107,
+              2619,
+              97
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              16,
+              72,
+              3406
+            ]
+          ],
+          "total": 18291
+        }
+      },
+      "oof_adjacent_errors": {
+        "total_samples": 18291,
+        "total_errors": 2321,
+        "error_rate": 0.126893,
+        "adjacent_errors": 2051,
+        "non_adjacent_errors": 270,
+        "adjacent_share_of_errors_pct": 88.37,
+        "top_confused_pairs": [
+          {
+            "true_class": "Overweight_Level_I",
+            "predicted_class": "Overweight_Level_II",
+            "count": 286,
+            "share_of_errors_pct": 12.32,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Overweight_Level_II",
+            "predicted_class": "Overweight_Level_I",
+            "count": 264,
+            "share_of_errors_pct": 11.37,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Overweight_Level_I",
+            "predicted_class": "Normal_Weight",
+            "count": 259,
+            "share_of_errors_pct": 11.16,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Obesity_Type_I",
+            "predicted_class": "Overweight_Level_II",
+            "count": 231,
+            "share_of_errors_pct": 9.95,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Overweight_Level_II",
+            "predicted_class": "Obesity_Type_I",
+            "count": 196,
+            "share_of_errors_pct": 8.44,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Insufficient_Weight",
+            "predicted_class": "Normal_Weight",
+            "count": 150,
+            "share_of_errors_pct": 6.46,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Normal_Weight",
+            "predicted_class": "Insufficient_Weight",
+            "count": 140,
+            "share_of_errors_pct": 6.03,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          },
+          {
+            "true_class": "Obesity_Type_I",
+            "predicted_class": "Obesity_Type_II",
+            "count": 125,
+            "share_of_errors_pct": 5.39,
+            "ordinal_distance": 1,
+            "is_adjacent": true
+          }
+        ]
+      },
+      "oof_by_source": {
+        "competition_s4e2": {
+          "n_samples": 16599,
+          "accuracy": 0.865835,
+          "macro_f1": 0.854551,
+          "weighted_f1": 0.865208,
+          "balanced_accuracy": 0.853956,
+          "missing_support_labels": [],
+          "per_class": {
+            "Insufficient_Weight": {
+              "precision": 0.926537,
+              "recall": 0.921013,
+              "f1": 0.923767,
+              "support": 2013
+            },
+            "Normal_Weight": {
+              "precision": 0.830038,
+              "recall": 0.885958,
+              "f1": 0.857087,
+              "support": 2464
+            },
+            "Overweight_Level_I": {
+              "precision": 0.764209,
+              "recall": 0.701446,
+              "f1": 0.731484,
+              "support": 1936
+            },
+            "Overweight_Level_II": {
+              "precision": 0.740865,
+              "recall": 0.75874,
+              "f1": 0.749696,
+              "support": 2031
+            },
+            "Obesity_Type_I": {
+              "precision": 0.844208,
+              "recall": 0.81491,
+              "f1": 0.8293,
+              "support": 2334
+            },
+            "Obesity_Type_II": {
+              "precision": 0.92699,
+              "recall": 0.921622,
+              "f1": 0.924298,
+              "support": 2590
+            },
+            "Obesity_Type_III": {
+              "precision": 0.958574,
+              "recall": 0.974002,
+              "f1": 0.966227,
+              "support": 3231
+            }
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Insufficient_Weight",
+              "Normal_Weight",
+              "Overweight_Level_I",
+              "Overweight_Level_II",
+              "Obesity_Type_I",
+              "Obesity_Type_II",
+              "Obesity_Type_III"
+            ],
+            "matrix": [
+              [
+                1854,
+                149,
+                7,
+                1,
+                1,
+                1,
+                0
+              ],
+              [
+                134,
+                2183,
+                118,
+                26,
+                3,
+                0,
+                0
+              ],
+              [
+                10,
+                257,
+                1358,
+                270,
+                41,
+                0,
+                0
+              ],
+              [
+                0,
+                39,
+                250,
+                1541,
+                190,
+                11,
+                0
+              ],
+              [
+                2,
+                2,
+                43,
+                229,
+                1902,
+                110,
+                46
+              ],
+              [
+                0,
+                0,
+                1,
+                12,
+                100,
+                2387,
+                90
+              ],
+              [
+                1,
+                0,
+                0,
+                1,
+                16,
+                66,
+                3147
+              ]
+            ],
+            "total": 16599
+          }
+        },
+        "original_uci": {
+          "n_samples": 1692,
+          "accuracy": 0.944444,
+          "macro_f1": 0.943945,
+          "weighted_f1": 0.944439,
+          "balanced_accuracy": 0.943897,
+          "missing_support_labels": [],
+          "per_class": {
+            "Insufficient_Weight": {
+              "precision": 0.973568,
+              "recall": 0.995495,
+              "f1": 0.98441,
+              "support": 222
+            },
+            "Normal_Weight": {
+              "precision": 0.9819,
+              "recall": 0.939394,
+              "f1": 0.960177,
+              "support": 231
+            },
+            "Overweight_Level_I": {
+              "precision": 0.915612,
+              "recall": 0.919492,
+              "f1": 0.917548,
+              "support": 236
+            },
+            "Overweight_Level_II": {
+              "precision": 0.906977,
+              "recall": 0.894495,
+              "f1": 0.900693,
+              "support": 218
+            },
+            "Obesity_Type_I": {
+              "precision": 0.948339,
+              "recall": 0.937956,
+              "f1": 0.943119,
+              "support": 274
+            },
+            "Obesity_Type_II": {
+              "precision": 0.909804,
+              "recall": 0.943089,
+              "f1": 0.926148,
+              "support": 246
+            },
+            "Obesity_Type_III": {
+              "precision": 0.973684,
+              "recall": 0.977358,
+              "f1": 0.975518,
+              "support": 265
+            }
+          },
+          "confusion_matrix": {
+            "labels": [
+              "Insufficient_Weight",
+              "Normal_Weight",
+              "Overweight_Level_I",
+              "Overweight_Level_II",
+              "Obesity_Type_I",
+              "Obesity_Type_II",
+              "Obesity_Type_III"
+            ],
+            "matrix": [
+              [
+                221,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                6,
+                217,
+                6,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                217,
+                16,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                14,
+                195,
+                6,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                257,
+                15,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                7,
+                232,
+                7
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                6,
+                259
+              ]
+            ],
+            "total": 1692
+          }
+        }
+      }
+    }
+  ],
+  "model_selection": {
+    "decision_rule": "simplest_model_within_one_validation_se_of_strongest_macro_f1",
+    "strongest_candidate": "tuned_xgb_full_raw",
+    "strongest_macro_f1_mean": 0.905458,
+    "strongest_macro_f1_se": 0.002253,
+    "one_se_threshold": 0.903205,
+    "qualifying_candidates": [
+      "tuned_xgb_full_raw",
+      "tuned_xgb_full_plus_bmi"
+    ],
+    "selected_candidate": "tuned_xgb_full_raw",
+    "selected_model_family": "xgboost",
+    "selected_feature_set": "full_raw",
+    "selected_complexity_rank": 4,
+    "candidates": [
+      {
+        "name": "majority",
+        "model_family": "majority",
+        "feature_set": "full_raw",
+        "complexity_rank": 1,
+        "macro_f1_mean": 0.045847,
+        "macro_f1_se": 1.8e-05,
+        "balanced_accuracy_mean": 0.142857,
+        "accuracy_mean": 0.191132,
+        "within_one_se": false
+      },
+      {
+        "name": "logistic_full_raw",
+        "model_family": "logistic",
+        "feature_set": "full_raw",
+        "complexity_rank": 2,
+        "macro_f1_mean": 0.855858,
+        "macro_f1_se": 0.002122,
+        "balanced_accuracy_mean": 0.856842,
+        "accuracy_mean": 0.869225,
+        "within_one_se": false
+      },
+      {
+        "name": "logistic_full_plus_bmi",
+        "model_family": "logistic",
+        "feature_set": "full_plus_bmi",
+        "complexity_rank": 3,
+        "macro_f1_mean": 0.860178,
+        "macro_f1_se": 0.00211,
+        "balanced_accuracy_mean": 0.861058,
+        "accuracy_mean": 0.873052,
+        "within_one_se": false
+      },
+      {
+        "name": "tuned_xgb_full_raw",
+        "model_family": "xgboost",
+        "feature_set": "full_raw",
+        "complexity_rank": 4,
+        "macro_f1_mean": 0.905458,
+        "macro_f1_se": 0.002253,
+        "balanced_accuracy_mean": 0.905263,
+        "accuracy_mean": 0.914056,
+        "within_one_se": true
+      },
+      {
+        "name": "tuned_xgb_full_plus_bmi",
+        "model_family": "xgboost",
+        "feature_set": "full_plus_bmi",
+        "complexity_rank": 5,
+        "macro_f1_mean": 0.904958,
+        "macro_f1_se": 0.002359,
+        "balanced_accuracy_mean": 0.904802,
+        "accuracy_mean": 0.913509,
+        "within_one_se": true
+      }
+    ]
+  },
+  "repeated_grouped_cv": {
+    "evaluation_scope": "dev_repeated_grouped_cv_only_locked_test_sealed",
+    "seeds": [
+      42,
+      142,
+      242
+    ],
+    "n_splits": 5,
+    "models": {
+      "majority": {
+        "feature_set": "full_raw",
+        "n_repeats": 3,
+        "n_splits_per_repeat": 5,
+        "total_folds": 15,
+        "accuracy": {
+          "mean": 0.191132,
+          "std": 9.2e-05,
+          "se": 2.4e-05,
+          "min": 0.191088,
+          "max": 0.191309
+        },
+        "macro_f1": {
+          "mean": 0.045847,
+          "std": 1.8e-05,
+          "se": 5e-06,
+          "min": 0.045838,
+          "max": 0.045882
+        },
+        "balanced_accuracy": {
+          "mean": 0.142857,
+          "std": 0.0,
+          "se": 0.0,
+          "min": 0.142857,
+          "max": 0.142857
+        }
+      },
+      "logistic_full_raw": {
+        "feature_set": "full_raw",
+        "n_repeats": 3,
+        "n_splits_per_repeat": 5,
+        "total_folds": 15,
+        "accuracy": {
+          "mean": 0.868223,
+          "std": 0.004683,
+          "se": 0.001209,
+          "min": 0.861711,
+          "max": 0.876982
+        },
+        "macro_f1": {
+          "mean": 0.854788,
+          "std": 0.005349,
+          "se": 0.001381,
+          "min": 0.846751,
+          "max": 0.864543
+        },
+        "balanced_accuracy": {
+          "mean": 0.855784,
+          "std": 0.005255,
+          "se": 0.001357,
+          "min": 0.8479,
+          "max": 0.865434
+        }
+      },
+      "tuned_xgb_full_raw": {
+        "feature_set": "full_raw",
+        "n_repeats": 3,
+        "n_splits_per_repeat": 5,
+        "total_folds": 15,
+        "accuracy": {
+          "mean": 0.915696,
+          "std": 0.002443,
+          "se": 0.000631,
+          "min": 0.910631,
+          "max": 0.920175
+        },
+        "macro_f1": {
+          "mean": 0.907389,
+          "std": 0.002657,
+          "se": 0.000686,
+          "min": 0.902214,
+          "max": 0.912002
+        },
+        "balanced_accuracy": {
+          "mean": 0.907167,
+          "std": 0.002708,
+          "se": 0.000699,
+          "min": 0.902142,
+          "max": 0.911586
+        }
+      }
+    }
+  },
+  "source_shift_audit": {
+    "evaluation_scope": "dev_only_locked_test_sealed",
+    "feature_set": "full_raw",
+    "cross_source_transfer": {
+      "logistic": {
+        "train_competition_eval_original": {
+          "train_rows": 16599,
+          "eval_rows": 1692,
+          "accuracy": 0.898345,
+          "macro_f1": 0.894738,
+          "balanced_accuracy": 0.895752
+        },
+        "train_original_eval_competition": {
+          "train_rows": 1692,
+          "eval_rows": 16599,
+          "accuracy": 0.823724,
+          "macro_f1": 0.804117,
+          "balanced_accuracy": 0.807175
+        }
+      },
+      "tuned_xgb": {
+        "train_competition_eval_original": {
+          "train_rows": 16599,
+          "eval_rows": 1692,
+          "accuracy": 0.95331,
+          "macro_f1": 0.951665,
+          "balanced_accuracy": 0.951717
+        },
+        "train_original_eval_competition": {
+          "train_rows": 1692,
+          "eval_rows": 16599,
+          "accuracy": 0.889993,
+          "macro_f1": 0.878201,
+          "balanced_accuracy": 0.877058
+        }
+      }
+    },
+    "original_uci_proximity_sensitivity": {
+      "logistic": [
+        {
+          "bucket": "close_l2_le_0.10",
+          "n_samples": 201,
+          "accuracy": 0.99005,
+          "macro_f1": 0.955882,
+          "balanced_accuracy": 0.942857
+        },
+        {
+          "bucket": "mid_0.10_to_0.25",
+          "n_samples": 194,
+          "accuracy": 0.979381,
+          "macro_f1": 0.943148,
+          "balanced_accuracy": 0.93356
+        },
+        {
+          "bucket": "far_gt_0.25_or_diff_cat",
+          "n_samples": 1297,
+          "accuracy": 0.888975,
+          "macro_f1": 0.899509,
+          "balanced_accuracy": 0.901296
+        }
+      ],
+      "tuned_xgb": [
+        {
+          "bucket": "close_l2_le_0.10",
+          "n_samples": 201,
+          "accuracy": 0.995025,
+          "macro_f1": 0.980045,
+          "balanced_accuracy": 0.971429
+        },
+        {
+          "bucket": "mid_0.10_to_0.25",
+          "n_samples": 194,
+          "accuracy": 0.994845,
+          "macro_f1": 0.987736,
+          "balanced_accuracy": 0.984127
+        },
+        {
+          "bucket": "far_gt_0.25_or_diff_cat",
+          "n_samples": 1297,
+          "accuracy": 0.949884,
+          "macro_f1": 0.956161,
+          "balanced_accuracy": 0.956678
+        }
+      ]
+    }
+  },
+  "locked_test_evaluation": {
+    "evaluation_scope": "single_final_locked_test_evaluation",
+    "selected_model_name": "tuned_xgb_full_raw",
+    "feature_set": "full_raw",
+    "train_rows_dev": 18291,
+    "held_out_rows_locked_test": 4574,
+    "locked_test_row_ids_sha256": "97860c2fe8704f35cc1cf4b4eea18404cb28d3396d42d359fb7c8ba891ff86bb",
+    "unseen_holdout_categories_handled": {
+      "CALC": [
+        "Always"
+      ]
+    },
+    "combined": {
+      "n_samples": 4574,
+      "accuracy": 0.913642,
+      "macro_f1": 0.905425,
+      "weighted_f1": 0.913675,
+      "balanced_accuracy": 0.905491,
+      "missing_support_labels": [],
+      "per_class": {
+        "Insufficient_Weight": {
+          "precision": 0.928826,
+          "recall": 0.93381,
+          "f1": 0.931311,
+          "support": 559
+        },
+        "Normal_Weight": {
+          "precision": 0.877581,
+          "recall": 0.882789,
+          "f1": 0.880178,
+          "support": 674
+        },
+        "Overweight_Level_I": {
+          "precision": 0.821092,
+          "recall": 0.802947,
+          "f1": 0.811918,
+          "support": 543
+        },
+        "Overweight_Level_II": {
+          "precision": 0.825784,
+          "recall": 0.843416,
+          "f1": 0.834507,
+          "support": 562
+        },
+        "Obesity_Type_I": {
+          "precision": 0.906585,
+          "recall": 0.906585,
+          "f1": 0.906585,
+          "support": 653
+        },
+        "Obesity_Type_II": {
+          "precision": 0.981534,
+          "recall": 0.974612,
+          "f1": 0.978061,
+          "support": 709
+        },
+        "Obesity_Type_III": {
+          "precision": 0.99656,
+          "recall": 0.994279,
+          "f1": 0.995418,
+          "support": 874
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Insufficient_Weight",
+          "Normal_Weight",
+          "Overweight_Level_I",
+          "Overweight_Level_II",
+          "Obesity_Type_I",
+          "Obesity_Type_II",
+          "Obesity_Type_III"
+        ],
+        "matrix": [
+          [
+            522,
+            32,
+            3,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            35,
+            595,
+            36,
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            42,
+            436,
+            56,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            7,
+            36,
+            474,
+            42,
+            3,
+            0
+          ],
+          [
+            1,
+            2,
+            17,
+            30,
+            592,
+            9,
+            2
+          ],
+          [
+            0,
+            0,
+            1,
+            4,
+            12,
+            691,
+            1
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            2,
+            1,
+            869
+          ]
+        ],
+        "total": 4574
+      }
+    },
+    "adjacent_errors": {
+      "total_samples": 4574,
+      "total_errors": 395,
+      "error_rate": 0.086358,
+      "adjacent_errors": 332,
+      "non_adjacent_errors": 63,
+      "adjacent_share_of_errors_pct": 84.05,
+      "top_confused_pairs": [
+        {
+          "true_class": "Overweight_Level_I",
+          "predicted_class": "Overweight_Level_II",
+          "count": 56,
+          "share_of_errors_pct": 14.18,
+          "ordinal_distance": 1,
+          "is_adjacent": true
+        },
+        {
+          "true_class": "Overweight_Level_I",
+          "predicted_class": "Normal_Weight",
+          "count": 42,
+          "share_of_errors_pct": 10.63,
+          "ordinal_distance": 1,
+          "is_adjacent": true
+        },
+        {
+          "true_class": "Overweight_Level_II",
+          "predicted_class": "Obesity_Type_I",
+          "count": 42,
+          "share_of_errors_pct": 10.63,
+          "ordinal_distance": 1,
+          "is_adjacent": true
+        },
+        {
+          "true_class": "Normal_Weight",
+          "predicted_class": "Overweight_Level_I",
+          "count": 36,
+          "share_of_errors_pct": 9.11,
+          "ordinal_distance": 1,
+          "is_adjacent": true
+        },
+        {
+          "true_class": "Overweight_Level_II",
+          "predicted_class": "Overweight_Level_I",
+          "count": 36,
+          "share_of_errors_pct": 9.11,
+          "ordinal_distance": 1,
+          "is_adjacent": true
+        },
+        {
+          "true_class": "Normal_Weight",
+          "predicted_class": "Insufficient_Weight",
+          "count": 35,
+          "share_of_errors_pct": 8.86,
+          "ordinal_distance": 1,
+          "is_adjacent": true
+        },
+        {
+          "true_class": "Insufficient_Weight",
+          "predicted_class": "Normal_Weight",
+          "count": 32,
+          "share_of_errors_pct": 8.1,
+          "ordinal_distance": 1,
+          "is_adjacent": true
+        },
+        {
+          "true_class": "Obesity_Type_I",
+          "predicted_class": "Overweight_Level_II",
+          "count": 30,
+          "share_of_errors_pct": 7.59,
+          "ordinal_distance": 1,
+          "is_adjacent": true
+        }
+      ]
+    },
+    "top_error_bmi_explanation": {
+      "pair": "Overweight_Level_I -> Overweight_Level_II",
+      "misclassified_rows": {
+        "count": 56,
+        "bmi_mean": 27.48,
+        "bmi_std": 1.38,
+        "bmi_median": 27.67,
+        "bmi_p10": 25.74,
+        "bmi_p90": 29.35
+      },
+      "misclassified_by_source": {
+        "competition_s4e2": 55,
+        "original_uci": 1
+      },
+      "true_class_correctly_classified": {
+        "count": 436,
+        "bmi_mean": 26.03,
+        "bmi_std": 1.09,
+        "bmi_median": 25.95,
+        "bmi_p10": 24.84,
+        "bmi_p90": 27.34
+      },
+      "predicted_class_correctly_classified": {
+        "count": 474,
+        "bmi_mean": 28.09,
+        "bmi_std": 1.3,
+        "bmi_median": 28.02,
+        "bmi_p10": 26.81,
+        "bmi_p90": 29.41
+      }
+    },
+    "by_source": {
+      "competition_s4e2": {
+        "n_samples": 4157,
+        "accuracy": 0.908347,
+        "macro_f1": 0.898033,
+        "weighted_f1": 0.908339,
+        "balanced_accuracy": 0.89804,
+        "missing_support_labels": [],
+        "per_class": {
+          "Insufficient_Weight": {
+            "precision": 0.922027,
+            "recall": 0.927451,
+            "f1": 0.924731,
+            "support": 510
+          },
+          "Normal_Weight": {
+            "precision": 0.869219,
+            "recall": 0.881877,
+            "f1": 0.875502,
+            "support": 618
+          },
+          "Overweight_Level_I": {
+            "precision": 0.813559,
+            "recall": 0.785276,
+            "f1": 0.799168,
+            "support": 489
+          },
+          "Overweight_Level_II": {
+            "precision": 0.806773,
+            "recall": 0.824847,
+            "f1": 0.81571,
+            "support": 491
+          },
+          "Obesity_Type_I": {
+            "precision": 0.896014,
+            "recall": 0.897569,
+            "f1": 0.896791,
+            "support": 576
+          },
+          "Obesity_Type_II": {
+            "precision": 0.983129,
+            "recall": 0.974164,
+            "f1": 0.978626,
+            "support": 658
+          },
+          "Obesity_Type_III": {
+            "precision": 0.996314,
+            "recall": 0.995092,
+            "f1": 0.995703,
+            "support": 815
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Insufficient_Weight",
+            "Normal_Weight",
+            "Overweight_Level_I",
+            "Overweight_Level_II",
+            "Obesity_Type_I",
+            "Obesity_Type_II",
+            "Obesity_Type_III"
+          ],
+          "matrix": [
+            [
+              473,
+              32,
+              3,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              35,
+              545,
+              31,
+              7,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              41,
+              384,
+              55,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              7,
+              34,
+              405,
+              42,
+              3,
+              0
+            ],
+            [
+              1,
+              2,
+              17,
+              29,
+              517,
+              8,
+              2
+            ],
+            [
+              0,
+              0,
+              1,
+              4,
+              11,
+              641,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              2,
+              0,
+              811
+            ]
+          ],
+          "total": 4157
+        }
+      },
+      "original_uci": {
+        "n_samples": 417,
+        "accuracy": 0.966427,
+        "macro_f1": 0.966098,
+        "weighted_f1": 0.966555,
+        "balanced_accuracy": 0.966446,
+        "missing_support_labels": [],
+        "per_class": {
+          "Insufficient_Weight": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 49
+          },
+          "Normal_Weight": {
+            "precision": 0.980392,
+            "recall": 0.892857,
+            "f1": 0.934579,
+            "support": 56
+          },
+          "Overweight_Level_I": {
+            "precision": 0.881356,
+            "recall": 0.962963,
+            "f1": 0.920354,
+            "support": 54
+          },
+          "Overweight_Level_II": {
+            "precision": 0.958333,
+            "recall": 0.971831,
+            "f1": 0.965035,
+            "support": 71
+          },
+          "Obesity_Type_I": {
+            "precision": 0.986842,
+            "recall": 0.974026,
+            "f1": 0.980392,
+            "support": 77
+          },
+          "Obesity_Type_II": {
+            "precision": 0.961538,
+            "recall": 0.980392,
+            "f1": 0.970874,
+            "support": 51
+          },
+          "Obesity_Type_III": {
+            "precision": 1.0,
+            "recall": 0.983051,
+            "f1": 0.991453,
+            "support": 59
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "Insufficient_Weight",
+            "Normal_Weight",
+            "Overweight_Level_I",
+            "Overweight_Level_II",
+            "Obesity_Type_I",
+            "Obesity_Type_II",
+            "Obesity_Type_III"
+          ],
+          "matrix": [
+            [
+              49,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              50,
+              5,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              52,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              69,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              75,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              50,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              58
+            ]
+          ],
+          "total": 417
+        }
+      }
+    }
+  }
+}
