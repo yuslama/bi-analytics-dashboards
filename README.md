@@ -55,7 +55,8 @@ Production-style Business Intelligence and ML evaluation dashboards built in **M
 ```mermaid
 flowchart LR
   MARTS["9 Sanitized CSV Marts<br/>(csv-marts/*.csv)"] --> WH["metabase/build_warehouse.py<br/>(SQLite3 Warehouse)"]
-  MARTS --> ST["streamlit_app/app.py<br/>(Streamlit + Plotly)"]
+  WH --> ST["streamlit_app/app.py<br/>(All 6 Interactive Dashboards · ?view=...&embed=true)"]
+  MARTS --> ST
   JSON["data/obesity_11b_summary.json<br/>(Aggregated ML Metrics)"] --> ST
   WH --> MB["Metabase Native SQL<br/>(metabase/sql/*.sql + provision_metabase.py)"]
   MARTS -.-> EXT["Plug-and-Play Import<br/>(Looker Studio / Power BI / Tableau)"]
@@ -88,7 +89,7 @@ bi-analytics-dashboards/
 │       ├── 03_pepsico_catalog.sql
 │       └── 04_foodyum_inventory.sql
 ├── streamlit_app/
-│   ├── app.py                         # Interactive multi-view Streamlit + Plotly suite
+│   ├── app.py                         # Interactive 6-dashboard Streamlit + Plotly suite (?view=<id>&embed=true)
 │   └── requirements.txt
 ├── screenshots/                       # Rendered PNG captures of all 6 dashboards
 ├── tests/
@@ -105,12 +106,12 @@ bi-analytics-dashboards/
 python3 -m unittest discover -s tests -v
 ```
 
-### 2. Run the Interactive Streamlit + Plotly Suite Locally
+### 2. Run the Interactive 6-Dashboard Streamlit + Plotly Suite Locally
 ```bash
 pip install -r requirements.txt
 streamlit run streamlit_app/app.py
 ```
-> **Deploy free on Streamlit Community Cloud:** Connect this repository in [share.streamlit.io](https://share.streamlit.io/) and set the main file path to `streamlit_app/app.py`.
+> **Deploy free on Streamlit Community Cloud:** Connect this repository in [share.streamlit.io](https://share.streamlit.io/) and set the main file path to `streamlit_app/app.py`. Deep-link any dashboard via `?view=obesity`, `?view=coursera`, `?view=employee-sentiment`, `?view=union-square`, `?view=pepsico`, or `?view=foodyum` (append `&embed=true` for clean modal embedding).
 
 ### 3. Build the Local SQLite Warehouse & Provision Metabase Dashboards
 ```bash
