@@ -52,7 +52,7 @@ default_idx = view_keys.index(default_key)
 
 st.set_page_config(
     page_title="BI & ML Evaluation Suite — Yuslam Asyrofi",
-    page_icon="📊",
+    page_icon=":material/bar_chart:",
     layout="wide",
     initial_sidebar_state="collapsed" if is_embed else "expanded",
 )
@@ -96,9 +96,11 @@ FEATURE_SET_LABELS = {
 }
 
 with st.sidebar:
-    st.markdown("### 📊 BI & Analytics Suite")
-    selected_label = st.radio("Select Dashboard", list(VIEWS.values()), index=default_idx)
+    st.markdown("### :material/analytics: BI & Analytics Suite")
+    selected_label = st.selectbox("Dashboard", list(VIEWS.values()), index=default_idx)
     selected_key = view_keys[list(VIEWS.values()).index(selected_label)]
+    if not is_embed and params.get("view") != selected_key:
+        st.query_params["view"] = selected_key
     st.divider()
     if selected_key == "obesity":
         st.caption("**Dataset:** Kaggle S4E2 (`20,758`) + UCI (`2,111`)")
@@ -214,12 +216,12 @@ if selected_key == "obesity":
                 "No Weight/Height (14 Lifestyle)": "#F97316",
                 "Prior Only": "#94A3B8",
             },
-            range_x=[0, 1.04],
+            range_x=[0, 1.12],
         )
         fig_ab.update_traces(texttemplate="%{text:.4f}", textposition="outside")
         fig_ab.update_layout(
             height=400,
-            margin=dict(l=10, r=24, t=12, b=10),
+            margin=dict(l=10, r=32, t=24, b=10),
             legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="left", x=0),
             xaxis_title="10-Fold StratifiedGroupKFold Macro-F1 (18,291 Dev Rows)",
             yaxis_title="",
